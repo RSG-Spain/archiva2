@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Archiva2</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <img src="RSGSpain_white.png" alt="RSG-Spain Logo" class="rsg-logo">
+            <div class="logo" id="main-title">RSG-Spain | Archivo de Bioinforma2</div>
+            <p class="subtitle" id="main-subtitle">Aprendiendo bioinformática, un Bioinforma2 a la vez</p>
+        </header>
+
+        <main>
+            <div class="search-container">
+                <input type="text" id="post-filter" placeholder="Buscar posts...">
+            </div>
+            <div class="swiper-container">
+                <div class="swiper-wrapper" id="swiper-wrapper">
+                    <!-- Slides will be injected here -->
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+            <button id="content-toggle" class="toggle-button">Cambiar a BioinfoComms</button>
+        </main>
+
+        <footer>
+            <p>Hecho con ❤️ por el Equipo de Comunicación Científica (RSG-Spain)</p>  <!-- Truly! -->
+        </footer>
+    </div>
+
+    <!-- Post Viewer Modal -->
+    <div id="post-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title">Post Title</h2>
+                <span id="modal-date">Date</span>
+            </div>
+            <div class="modal-body">
+                <div class="post-images" id="post-images">
+                    <!-- Images will be injected here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js?v=20251216-3"></script>
+</body>
+
+</html>
