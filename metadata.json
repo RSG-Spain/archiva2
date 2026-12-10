@@ -1,0 +1,318 @@
+{
+  "bioinforma2-2026-11-25-paletas-de-colores-en-r": {
+    "tags": ["R", "Visualización"],
+    "authors": ["Eduardo Aranda Cañada", "Eva María Esquinas Román"]
+  },
+  "bioinforma2-2026-11-18-metabolomica-espacial-ii": {
+    "tags": ["Espacial", "Metabolómica"],
+    "authors": ["Nadia Moltó"]
+  },
+  "bioinforma2-2026-11-04-genomas-de-organulos": {
+    "tags": ["Genómica"],
+    "authors": ["Noelia Viñolo Rivera"]
+  },
+  "bioinforma2-2026-10-21-alphafold": {
+    "tags": ["IA & ML", "Proteínas"],
+    "authors": ["Adrián Berenguer Agustí"]
+  },
+  "bioinforma2-2026-10-14-vs-code-extensions": {
+    "tags": ["VS Code", "Productividad"],
+    "authors": ["Raquel Villar Roca"]
+  },
+  "bioinforma2-2026-10-07-nombrar-genes": {
+    "tags": ["Genómica", "Fundamentos"],
+    "authors": ["Pablo Jiménez Barrios"]
+  },
+  "bioinforma2-2026-09-16-machine-learning-en-bioinformatica": {
+    "tags": ["IA & ML"],
+    "authors": ["Jorge Cervera García"]
+  },
+  "bioinforma2-2026-09-09-benchmark-bioinformatico": {
+    "tags": ["Reproducibilidad", "Fundamentos"],
+    "authors": ["Laia Diez-Ahijado"]
+  },
+  "bioinforma2-2026-07-29-metabolomica-espacial": {
+    "tags": ["Espacial", "Metabolómica"],
+    "authors": ["Nadia Moltó"]
+  },
+  "bioinforma2-2026-07-22-reproducibilidad-modularidad-automatizacion": {
+    "tags": ["Reproducibilidad", "Nextflow"],
+    "authors": ["Elena Núñez Tomás"]
+  },
+  "bioinforma2-2026-07-08-traduccion-inversa": {
+    "tags": ["Proteínas", "Genómica"],
+    "authors": ["Adrián Berenguer Agustí"]
+  },
+  "bioinforma2-2026-07-01-filogenia": {
+    "tags": ["Genómica", "Fundamentos"],
+    "authors": ["Raquel Villar Roca"]
+  },
+  "bioinforma2-2026-06-10-reduccion-de-la-dimensionalidad": {
+    "tags": ["Single-Cell", "Estadística"],
+    "authors": ["Pablo Jiménez Barrios"]
+  },
+  "bioinforma2-2026-06-03-algoritmos-en-genomica": {
+    "tags": ["Genómica", "Fundamentos"],
+    "authors": ["Jorge Cervera García"]
+  },
+  "bioinforma2-2026-05-20-de-bash-a-nextflow": {
+    "tags": ["Nextflow", "Linux & Bash"],
+    "authors": ["Mónica Cabrera-Pasadas"]
+  },
+  "bioinforma2-2026-05-06-transcriptomica-espacial": {
+    "tags": ["Transcriptómica", "Espacial"],
+    "authors": ["Adrián Berenguer Agustí"]
+  },
+  "bioinforma2-2026-04-15-analisis-de-arrays-de-metilacion-ii": {
+    "tags": ["Epigenómica", "Estadística"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinforma2-2026-03-11-dia-de-la-bioinformatica": {
+    "tags": ["Comunidad", "Proteínas"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinforma2-2026-03-04-ai-para-generar-antibioticos": {
+    "tags": ["IA & ML", "Proteínas"],
+    "authors": ["Adrián Berenguer Agustí"]
+  },
+  "bioinforma2-2026-02-25-citometria-espectral": {
+    "tags": ["Single-Cell", "Inmunología"],
+    "authors": ["Mónica Cabrera-Pasadas"]
+  },
+  "bioinforma2-2026-02-18-anotacion-single-cell": {
+    "tags": ["Single-Cell", "Transcriptómica"],
+    "authors": ["Eduardo Aranda Cañada"]
+  },
+  "bioinforma2-2026-02-11-archivos-fasta": {
+    "tags": ["Genómica", "Fundamentos"],
+    "authors": ["Raquel Villar Roca"]
+  },
+  "bioinforma2-2026-02-04-analisis-de-repertorios-ii": {
+    "tags": ["Inmunología", "Secuenciación"],
+    "authors": ["Pablo Jiménez Barrios"]
+  },
+  "bioinforma2-2026-01-21-analisis-de-arrays-de-metilacion": {
+    "tags": ["Epigenómica", "Fundamentos"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinforma2-2025-12-23-como-aprender-bioinformatica": {
+    "tags": ["Carrera & Recursos", "Comunidad"],
+    "authors": ["Daniel González Camblor", "Equipo ECC"]
+  },
+  "bioinforma2-2025-12-17-tipos-de-normalizacion": {
+    "tags": ["Estadística", "Transcriptómica"],
+    "authors": ["Jorge Cervera García"]
+  },
+  "bioinforma2-2025-12-10-ai-para-generar-anticuerpos": {
+    "tags": ["IA & ML", "Inmunología"],
+    "authors": ["Adrián Berenguer Agustí"]
+  },
+  "bioinforma2-2025-12-03-analisis-de-repertorios": {
+    "tags": ["Inmunología", "Secuenciación"],
+    "authors": ["Pablo Jiménez Barrios"]
+  },
+  "bioinforma2-2025-11-19-docker-ii": {
+    "tags": ["Docker", "Reproducibilidad"],
+    "authors": []
+  },
+  "bioinforma2-2025-11-05-shiny-datos-que-cobran-vida": {
+    "tags": ["R", "Visualización"],
+    "authors": ["Eduardo Aranda Cañada"]
+  },
+  "bioinforma2-2025-10-15-secuenciacion-ngs": {
+    "tags": ["Secuenciación", "Genómica"],
+    "authors": ["Raquel Villar Roca"]
+  },
+  "bioinforma2-2025-10-08-bash-vs-gui": {
+    "tags": ["Linux & Bash", "Fundamentos"],
+    "authors": ["Camila Engler"]
+  },
+  "bioinforma2-2025-09-30-bioinformatica-vs-biologia-computacional": {
+    "tags": ["Fundamentos", "Carrera & Recursos"],
+    "authors": ["Daniel González Camblor", "Eva María Esquinas Román"]
+  },
+  "bioinforma2-2025-06-25-scaffoldbasico": {
+    "tags": ["Genómica", "Secuenciación"],
+    "authors": ["Camila Engler"]
+  },
+  "bioinforma2-2025-06-04-visual-studio-code": {
+    "tags": ["VS Code", "Productividad"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinforma2-2025-05-28-renv": {
+    "tags": ["R", "Reproducibilidad"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinforma2-2025-05-21-comandos-awk-grep-y-sed-primeros-pasos-en-linux": {
+    "tags": ["Linux & Bash"],
+    "authors": ["Adam Casas", "Raquel Villar Roca"]
+  },
+  "bioinforma2-2025-05-14-data-visualization": {
+    "tags": ["R", "Visualización"],
+    "authors": ["Carlos Rangel"]
+  },
+  "bioinforma2-2025-05-12-crea-tu-cuaderno-digital": {
+    "tags": ["Productividad", "Reproducibilidad"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinforma2-2025-05-07-contenedores-docker-y-singularity": {
+    "tags": ["Docker", "Reproducibilidad"],
+    "authors": []
+  },
+  "bioinforma2-2025-04-30-shortcuts-para-r-y-python": {
+    "tags": ["R", "Python"],
+    "authors": ["Laia Diez-Ahijado"]
+  },
+  "bioinforma2-2025-04-23-la-evolucion-de-la-transcriptomica": {
+    "tags": ["Transcriptómica", "Single-Cell"],
+    "authors": ["Eduardo Aranda Cañada"]
+  },
+  "bioinforma2-2025-04-02-github": {
+    "tags": ["Git & GitHub", "Reproducibilidad"],
+    "authors": ["Andrea Santisteban Veiga"]
+  },
+  "bioinforma2-2025-03-26-montar-un-servidor-ssh": {
+    "tags": ["Linux & Bash", "HPC & Servidores"],
+    "authors": ["Raquel Villar Roca", "Adam Casas"]
+  },
+  "bioinforma2-2025-03-19-principal-component-analysis": {
+    "tags": ["Estadística", "R"],
+    "authors": ["Camila Engler"]
+  },
+  "bioinforma2-2025-03-05-clusters-de-computo": {
+    "tags": ["HPC & Servidores", "Linux & Bash"],
+    "authors": []
+  },
+  "bioinforma2-2025-02-26-coordenadas-0-based-vs-1-based": {
+    "tags": ["Genómica", "Fundamentos"],
+    "authors": []
+  },
+  "bioinforma2-2024-04-01-genecodis": {
+    "tags": ["Estadística", "Transcriptómica"],
+    "authors": ["Adrián García Moreno"]
+  },
+  "bioinforma2-2023-12-20-que-es-un-gwas": {
+    "tags": ["Genómica", "Estadística"],
+    "authors": ["Eva Tosco-Herrera", "Eva Suárez-Pajés"]
+  },
+  "bioinforma2-2023-11-24-reduccion-de-dimensiones": {
+    "tags": ["Estadística", "Single-Cell"],
+    "authors": ["Rodrigo Senovilla Ganzo", "Luis Cervera Seco"]
+  },
+  "bioinforma2-2023-11-15-ontologia-de-fenotipos": {
+    "tags": ["Fundamentos", "Genómica"],
+    "authors": []
+  },
+  "bioinforma2-2023-06-27-spatial-transcriptomics": {
+    "tags": ["Transcriptómica", "Espacial"],
+    "authors": ["Rodrigo Senovilla Ganzo", "Luis Cervera Seco"]
+  },
+  "bioinforma2-2023-06-14-anotadores-de-variantes-vep-y-annovar": {
+    "tags": ["Genómica", "Secuenciación"],
+    "authors": []
+  },
+  "bioinforma2-2023-05-16-transcriptomica": {
+    "tags": ["Transcriptómica", "Single-Cell"],
+    "authors": []
+  },
+  "bioinforma2-2023-05-10-crear-figuras-con-inkscape": {
+    "tags": ["Visualización", "Productividad"],
+    "authors": ["Mónica Cabrera-Pasadas"]
+  },
+  "bioinforma2-2023-04-26-metagenomica": {
+    "tags": ["Microbioma", "Secuenciación"],
+    "authors": ["Carla Perpiñá-Clérigues", "Verónica Tolosa"]
+  },
+  "bioinforma2-2023-03-29-shiny-apps": {
+    "tags": ["R", "Visualización"],
+    "authors": ["Mónica Cabrera-Pasadas"]
+  },
+  "bioinforma2-2023-02-08-nosotras-en-la-bioinformatica": {
+    "tags": ["Comunidad"],
+    "authors": ["Carla Perpiñá-Clérigues"]
+  },
+  "bioinforma2-2023-01-18-que-es-chatgpt": {
+    "tags": ["IA & ML", "Productividad"],
+    "authors": ["Mónica Cabrera-Pasadas"]
+  },
+  "bioinforma2-2022-12-28-google-collab": {
+    "tags": ["Python", "R"],
+    "authors": []
+  },
+  "bioinforma2-2022-12-07-cheat-sheet": {
+    "tags": ["Python", "R"],
+    "authors": ["Carla Perpiñá-Clérigues"]
+  },
+  "bioinforma2-2022-12-02-quarto": {
+    "tags": ["Reproducibilidad", "Productividad"],
+    "authors": ["Carla Perpiñá-Clérigues"]
+  },
+  "bioinforma2-2022-11-30-como-leer-ficheros-masivos-rapidamente-en-r": {
+    "tags": ["R", "Productividad"],
+    "authors": ["Mónica Cabrera-Pasadas"]
+  },
+  "bioinforma2-2022-11-23-git-y-github": {
+    "tags": ["Git & GitHub", "Reproducibilidad"],
+    "authors": []
+  },
+  "bioinforma2-2022-10-26-familiarizarse-con-la-bioinformatica": {
+    "tags": ["Fundamentos", "Carrera & Recursos"],
+    "authors": ["Cristina Muntañola Valero"]
+  },
+  "bioinfocomms-2026-05-27-katherin-otalora-amps-en-reptiles": {
+    "tags": ["Proteínas", "Inmunología"],
+    "authors": ["Laia Diez-Ahijado"]
+  },
+  "bioinfocomms-2026-04-29-everardo-gutierrez-millan-triatoma-pallidipennis-y-chagas": {
+    "tags": ["Microbioma", "Secuenciación"],
+    "authors": ["Fabián Robledo"]
+  },
+  "bioinfocomms-2026-04-08-carolina-gomez-albarran-micotoxinas-y-kefir": {
+    "tags": ["Microbioma", "Transcriptómica"],
+    "authors": ["Jorge Cervera García"]
+  },
+  "bioinfocomms-2026-03-26-pablo-castillo-garcia-digestion-anaerobia": {
+    "tags": ["Microbioma", "Estadística"],
+    "authors": ["Pablo Jiménez Barrios"]
+  },
+  "bioinfocomms-2026-01-28-jorge-martin-arana-ctdna-en-cancer-de-colon": {
+    "tags": ["Genómica", "Secuenciación"],
+    "authors": ["Laia Diez-Ahijado"]
+  },
+  "bioinfocomms-bioinfocomms-4-carolina-monzo-mosim": {
+    "date": "2025-06-12",
+    "tags": ["Single-Cell", "Transcriptómica"],
+    "authors": []
+  },
+  "bioinfocomms-bioinfocomms-3-carolina-monzo-long-reads": {
+    "date": "2025-04-16",
+    "tags": ["Secuenciación", "Transcriptómica"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinfocomms-bioinfocomms-2-claudio-diaz-garcia": {
+    "date": "2025-02-19",
+    "tags": ["Microbioma", "Proteínas"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinfocomms-bioinfocomms-1-lluis-bertrans": {
+    "date": "2025-01-25",
+    "tags": ["Microbioma", "Genómica"],
+    "authors": ["Fabián Robledo", "Daniel González Camblor"]
+  },
+  "bioinfopaths-2026-12-02-la-ia-y-los-llms-en-bioinformatica": {
+    "tags": ["IA & ML", "Carrera & Recursos"],
+    "authors": ["Daniel González Camblor"]
+  },
+  "bioinfopaths-2026-10-28-recursos-de-aprendizaje-rosalind": {
+    "tags": ["Carrera & Recursos", "Python"],
+    "authors": ["Fabián Robledo"]
+  },
+  "bioinfopaths-2026-05-13-becas-de-doctorado": {
+    "tags": ["Carrera & Recursos"],
+    "authors": ["Raquel Villar Roca"]
+  },
+  "bioinfopaths-2026-04-22-como-elegir-un-buen-laboratorio": {
+    "tags": ["Carrera & Recursos"],
+    "authors": ["Laia Diez-Ahijado"]
+  }
+}

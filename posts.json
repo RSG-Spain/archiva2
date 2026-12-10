@@ -1,0 +1,2117 @@
+{
+  "bioinforma2": [
+    {
+      "id": "bioinforma2-2026-11-25-paletas-de-colores-en-r",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-11-25 Paletas de colores en R",
+      "title": "Paletas de colores en R",
+      "authors": [
+        "Eduardo Aranda Cañada",
+        "Eva María Esquinas Román"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "R",
+        "Visualización"
+      ],
+      "date": "2026-11-25",
+      "year": 2026,
+      "slideCount": 5,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-11-18-metabolomica-espacial-ii",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-11-18 Metabolómica espacial (II)",
+      "title": "Metabolómica espacial (II)",
+      "authors": [
+        "Nadia Moltó"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Espacial",
+        "Metabolómica"
+      ],
+      "date": "2026-11-18",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-11-04-genomas-de-organulos",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-11-04 Genomas de orgánulos",
+      "title": "Genomas de orgánulos",
+      "authors": [
+        "Noelia Viñolo Rivera"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica"
+      ],
+      "date": "2026-11-04",
+      "year": 2026,
+      "slideCount": 4,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-10-21-alphafold",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-10-21 AlphaFold",
+      "title": "AlphaFold",
+      "authors": [
+        "Adrián Berenguer Agustí"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "IA & ML",
+        "Proteínas"
+      ],
+      "date": "2026-10-21",
+      "year": 2026,
+      "slideCount": 12,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png",
+        "11.png",
+        "12.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-10-14-vs-code-extensions",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-10-14 VS Code extensions",
+      "title": "VS Code extensions",
+      "authors": [
+        "Raquel Villar Roca"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "VS Code",
+        "Productividad"
+      ],
+      "date": "2026-10-14",
+      "year": 2026,
+      "slideCount": 5,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-10-07-nombrar-genes",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-10-07 Nombrar genes",
+      "title": "Nombrar genes",
+      "authors": [
+        "Pablo Jiménez Barrios"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Fundamentos"
+      ],
+      "date": "2026-10-07",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-09-16-machine-learning-en-bioinformatica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-09-16 Machine Learning en bioinformática",
+      "title": "Machine Learning en bioinformática",
+      "authors": [
+        "Jorge Cervera García"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "IA & ML"
+      ],
+      "date": "2026-09-16",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-09-09-benchmark-bioinformatico",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-09-09 Benchmark bioinformático",
+      "title": "Benchmark bioinformático",
+      "authors": [
+        "Laia Diez-Ahijado"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Reproducibilidad",
+        "Fundamentos"
+      ],
+      "date": "2026-09-09",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-07-29-metabolomica-espacial",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-07-29 Metabolómica espacial",
+      "title": "Metabolómica espacial",
+      "authors": [
+        "Nadia Moltó"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Espacial",
+        "Metabolómica"
+      ],
+      "date": "2026-07-29",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-07-22-reproducibilidad-modularidad-automatizacion",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-07-22 Reproducibilidad, modularidad, automatización",
+      "title": "Reproducibilidad, modularidad, automatización",
+      "authors": [
+        "Elena Núñez Tomás"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Reproducibilidad",
+        "Nextflow"
+      ],
+      "date": "2026-07-22",
+      "year": 2026,
+      "slideCount": 10,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-07-08-traduccion-inversa",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-07-08 Traducción inversa",
+      "title": "Traducción inversa",
+      "authors": [
+        "Adrián Berenguer Agustí"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Proteínas",
+        "Genómica"
+      ],
+      "date": "2026-07-08",
+      "year": 2026,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-07-01-filogenia",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-07-01 Filogenia",
+      "title": "Filogenia",
+      "authors": [
+        "Raquel Villar Roca"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Fundamentos"
+      ],
+      "date": "2026-07-01",
+      "year": 2026,
+      "slideCount": 5,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-06-10-reduccion-de-la-dimensionalidad",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-06-10 Reducción de la dimensionalidad",
+      "title": "Reducción de la dimensionalidad",
+      "authors": [
+        "Pablo Jiménez Barrios"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Single-Cell",
+        "Estadística"
+      ],
+      "date": "2026-06-10",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-06-03-algoritmos-en-genomica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-06-03 Algoritmos en genómica",
+      "title": "Algoritmos en genómica",
+      "authors": [
+        "Jorge Cervera García"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Fundamentos"
+      ],
+      "date": "2026-06-03",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-05-20-de-bash-a-nextflow",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-05-20 De bash a Nextflow",
+      "title": "De bash a Nextflow",
+      "authors": [
+        "Mónica Cabrera-Pasadas"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Nextflow",
+        "Linux & Bash"
+      ],
+      "date": "2026-05-20",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.jpg",
+        "2.jpg",
+        "3.jpg",
+        "4.jpg",
+        "5.jpg",
+        "6.jpg"
+      ],
+      "cover": "1.jpg"
+    },
+    {
+      "id": "bioinforma2-2026-05-06-transcriptomica-espacial",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-05-06 Transcriptómica espacial",
+      "title": "Transcriptómica espacial",
+      "authors": [
+        "Adrián Berenguer Agustí"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Transcriptómica",
+        "Espacial"
+      ],
+      "date": "2026-05-06",
+      "year": 2026,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-04-15-analisis-de-arrays-de-metilacion-ii",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-04-15 Análisis de arrays de metilación (II)",
+      "title": "Análisis de arrays de metilación (II)",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Epigenómica",
+        "Estadística"
+      ],
+      "date": "2026-04-15",
+      "year": 2026,
+      "slideCount": 9,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-03-11-dia-de-la-bioinformatica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-03-11 Día de la Bioinformática",
+      "title": "Día de la Bioinformática",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Comunidad",
+        "Proteínas"
+      ],
+      "date": "2026-03-11",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-03-04-ai-para-generar-antibioticos",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-03-04 AI para generar Antibióticos",
+      "title": "AI para generar Antibióticos",
+      "authors": [
+        "Adrián Berenguer Agustí"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "IA & ML",
+        "Proteínas"
+      ],
+      "date": "2026-03-04",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-02-25-citometria-espectral",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-02-25 Citometría espectral",
+      "title": "Citometría espectral",
+      "authors": [
+        "Mónica Cabrera-Pasadas"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Single-Cell",
+        "Inmunología"
+      ],
+      "date": "2026-02-25",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-02-18-anotacion-single-cell",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-02-18 Anotación Single-Cell",
+      "title": "Anotación Single-Cell",
+      "authors": [
+        "Eduardo Aranda Cañada"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Single-Cell",
+        "Transcriptómica"
+      ],
+      "date": "2026-02-18",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-02-11-archivos-fasta",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-02-11 Archivos FASTA",
+      "title": "Archivos FASTA",
+      "authors": [
+        "Raquel Villar Roca"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Fundamentos"
+      ],
+      "date": "2026-02-11",
+      "year": 2026,
+      "slideCount": 5,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-02-04-analisis-de-repertorios-ii",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-02-04 Análisis de repertorios (II)",
+      "title": "Análisis de repertorios (II)",
+      "authors": [
+        "Pablo Jiménez Barrios"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Inmunología",
+        "Secuenciación"
+      ],
+      "date": "2026-02-04",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2026-01-21-analisis-de-arrays-de-metilacion",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2026-01-21 Análisis de arrays de metilación",
+      "title": "Análisis de arrays de metilación",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Epigenómica",
+        "Fundamentos"
+      ],
+      "date": "2026-01-21",
+      "year": 2026,
+      "slideCount": 10,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-12-23-como-aprender-bioinformatica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-12-23 Cómo aprender Bioinformática",
+      "title": "Cómo aprender Bioinformática",
+      "authors": [
+        "Daniel González Camblor",
+        "Equipo ECC"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Carrera & Recursos",
+        "Comunidad"
+      ],
+      "date": "2025-12-23",
+      "year": 2025,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-12-17-tipos-de-normalizacion",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-12-17 Tipos de Normalización",
+      "title": "Tipos de Normalización",
+      "authors": [
+        "Jorge Cervera García"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Estadística",
+        "Transcriptómica"
+      ],
+      "date": "2025-12-17",
+      "year": 2025,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-12-10-ai-para-generar-anticuerpos",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-12-10 AI para generar Anticuerpos",
+      "title": "AI para generar Anticuerpos",
+      "authors": [
+        "Adrián Berenguer Agustí"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "IA & ML",
+        "Inmunología"
+      ],
+      "date": "2025-12-10",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-12-03-analisis-de-repertorios",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-12-03 Análisis de repertorios",
+      "title": "Análisis de repertorios",
+      "authors": [
+        "Pablo Jiménez Barrios"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Inmunología",
+        "Secuenciación"
+      ],
+      "date": "2025-12-03",
+      "year": 2025,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-11-19-docker-ii",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-11-19 Docker (II)",
+      "title": "Docker (II)",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Docker",
+        "Reproducibilidad"
+      ],
+      "date": "2025-11-19",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-11-05-shiny-datos-que-cobran-vida",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-11-05 SHINY datos que cobran vida",
+      "title": "SHINY datos que cobran vida",
+      "authors": [
+        "Eduardo Aranda Cañada"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "R",
+        "Visualización"
+      ],
+      "date": "2025-11-05",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-10-15-secuenciacion-ngs",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-10-15 Secuenciación NGS",
+      "title": "Secuenciación NGS",
+      "authors": [
+        "Raquel Villar Roca"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Secuenciación",
+        "Genómica"
+      ],
+      "date": "2025-10-15",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-10-08-bash-vs-gui",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-10-08 bash vs. gui",
+      "title": "bash vs. gui",
+      "authors": [
+        "Camila Engler"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Linux & Bash",
+        "Fundamentos"
+      ],
+      "date": "2025-10-08",
+      "year": 2025,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-09-30-bioinformatica-vs-biologia-computacional",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-09-30 Bioinformática vs. Biología Computacional",
+      "title": "Bioinformática vs. Biología Computacional",
+      "authors": [
+        "Daniel González Camblor",
+        "Eva María Esquinas Román"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Fundamentos",
+        "Carrera & Recursos"
+      ],
+      "date": "2025-09-30",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-06-25-scaffoldbasico",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-06-25 ScaffoldBasico",
+      "title": "ScaffoldBasico",
+      "authors": [
+        "Camila Engler"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Secuenciación"
+      ],
+      "date": "2025-06-25",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-06-04-visual-studio-code",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-06-04 Visual Studio Code",
+      "title": "Visual Studio Code",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "VS Code",
+        "Productividad"
+      ],
+      "date": "2025-06-04",
+      "year": 2025,
+      "slideCount": 9,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-05-28-renv",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-05-28 renv",
+      "title": "renv",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "R",
+        "Reproducibilidad"
+      ],
+      "date": "2025-05-28",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-05-21-comandos-awk-grep-y-sed-primeros-pasos-en-linux",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-05-21 Comandos awk, grep y sed (Primeros pasos en Linux)",
+      "title": "Comandos awk, grep y sed (Primeros pasos en Linux)",
+      "authors": [
+        "Adam Casas",
+        "Raquel Villar Roca"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Linux & Bash"
+      ],
+      "date": "2025-05-21",
+      "year": 2025,
+      "slideCount": 10,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-05-14-data-visualization",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-05-14 Data Visualization",
+      "title": "Data Visualization",
+      "authors": [
+        "Carlos Rangel"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "R",
+        "Visualización"
+      ],
+      "date": "2025-05-14",
+      "year": 2025,
+      "slideCount": 10,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-05-12-crea-tu-cuaderno-digital",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-05-12 Crea tu cuaderno digital",
+      "title": "Crea tu cuaderno digital",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Productividad",
+        "Reproducibilidad"
+      ],
+      "date": "2025-05-12",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-05-07-contenedores-docker-y-singularity",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-05-07 Contenedores: Docker y Singularity",
+      "title": "Contenedores: Docker y Singularity",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Docker",
+        "Reproducibilidad"
+      ],
+      "date": "2025-05-07",
+      "year": 2025,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-04-30-shortcuts-para-r-y-python",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-04-30 Shortcuts para R y Python",
+      "title": "Shortcuts para R y Python",
+      "authors": [
+        "Laia Diez-Ahijado"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "R",
+        "Python"
+      ],
+      "date": "2025-04-30",
+      "year": 2025,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-04-23-la-evolucion-de-la-transcriptomica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-04-23 La evolución de la transcriptómica",
+      "title": "La evolución de la transcriptómica",
+      "authors": [
+        "Eduardo Aranda Cañada"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Transcriptómica",
+        "Single-Cell"
+      ],
+      "date": "2025-04-23",
+      "year": 2025,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-04-02-github",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-04-02 GitHub",
+      "title": "GitHub",
+      "authors": [
+        "Andrea Santisteban Veiga"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Git & GitHub",
+        "Reproducibilidad"
+      ],
+      "date": "2025-04-02",
+      "year": 2025,
+      "slideCount": 10,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-03-26-montar-un-servidor-ssh",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-03-26 Montar un servidor ssh",
+      "title": "Montar un servidor ssh",
+      "authors": [
+        "Raquel Villar Roca",
+        "Adam Casas"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Linux & Bash",
+        "HPC & Servidores"
+      ],
+      "date": "2025-03-26",
+      "year": 2025,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-03-19-principal-component-analysis",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-03-19 Principal Component Analysis",
+      "title": "Principal Component Analysis",
+      "authors": [
+        "Camila Engler"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Estadística",
+        "R"
+      ],
+      "date": "2025-03-19",
+      "year": 2025,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-03-05-clusters-de-computo",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-03-05 Clústers de cómputo",
+      "title": "Clústers de cómputo",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "HPC & Servidores",
+        "Linux & Bash"
+      ],
+      "date": "2025-03-05",
+      "year": 2025,
+      "slideCount": 4,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2025-02-26-coordenadas-0-based-vs-1-based",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2025-02-26 Coordenadas 0-based vs. 1-based",
+      "title": "Coordenadas 0-based vs. 1-based",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Fundamentos"
+      ],
+      "date": "2025-02-26",
+      "year": 2025,
+      "slideCount": 4,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2024-04-01-genecodis",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2024-04-01 GeneCodis",
+      "title": "GeneCodis",
+      "authors": [
+        "Adrián García Moreno"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Estadística",
+        "Transcriptómica"
+      ],
+      "date": "2024-04-01",
+      "year": 2024,
+      "slideCount": 12,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png",
+        "11.png",
+        "12.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-12-20-que-es-un-gwas",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-12-20 Qué es un GWAS",
+      "title": "Qué es un GWAS",
+      "authors": [
+        "Eva Tosco-Herrera",
+        "Eva Suárez-Pajés"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Estadística"
+      ],
+      "date": "2023-12-20",
+      "year": 2023,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-11-24-reduccion-de-dimensiones",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-11-24 Reducción de dimensiones",
+      "title": "Reducción de dimensiones",
+      "authors": [
+        "Rodrigo Senovilla Ganzo",
+        "Luis Cervera Seco"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Estadística",
+        "Single-Cell"
+      ],
+      "date": "2023-11-24",
+      "year": 2023,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-11-15-ontologia-de-fenotipos",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-11-15 Ontología de fenotipos",
+      "title": "Ontología de fenotipos",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Fundamentos",
+        "Genómica"
+      ],
+      "date": "2023-11-15",
+      "year": 2023,
+      "slideCount": 4,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-06-27-spatial-transcriptomics",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-06-27 Spatial transcriptomics",
+      "title": "Spatial transcriptomics",
+      "authors": [
+        "Rodrigo Senovilla Ganzo",
+        "Luis Cervera Seco"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Transcriptómica",
+        "Espacial"
+      ],
+      "date": "2023-06-27",
+      "year": 2023,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-06-14-anotadores-de-variantes-vep-y-annovar",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-06-14 Anotadores de variantes: VEP y ANNOVAR",
+      "title": "Anotadores de variantes: VEP y ANNOVAR",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Genómica",
+        "Secuenciación"
+      ],
+      "date": "2023-06-14",
+      "year": 2023,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-05-16-transcriptomica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-05-16 Transcriptómica",
+      "title": "Transcriptómica",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Transcriptómica",
+        "Single-Cell"
+      ],
+      "date": "2023-05-16",
+      "year": 2023,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-05-10-crear-figuras-con-inkscape",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-05-10 Crear figuras con Inkscape",
+      "title": "Crear figuras con Inkscape",
+      "authors": [
+        "Mónica Cabrera-Pasadas"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Visualización",
+        "Productividad"
+      ],
+      "date": "2023-05-10",
+      "year": 2023,
+      "slideCount": 4,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-04-26-metagenomica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-04-26 Metagenómica",
+      "title": "Metagenómica",
+      "authors": [
+        "Carla Perpiñá-Clérigues",
+        "Verónica Tolosa"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Microbioma",
+        "Secuenciación"
+      ],
+      "date": "2023-04-26",
+      "year": 2023,
+      "slideCount": 12,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png",
+        "11.png",
+        "12.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-03-29-shiny-apps",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-03-29 Shiny apps",
+      "title": "Shiny apps",
+      "authors": [
+        "Mónica Cabrera-Pasadas"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "R",
+        "Visualización"
+      ],
+      "date": "2023-03-29",
+      "year": 2023,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-02-08-nosotras-en-la-bioinformatica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-02-08 Nosotras en la bioinformática",
+      "title": "Nosotras en la bioinformática",
+      "authors": [
+        "Carla Perpiñá-Clérigues"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Comunidad"
+      ],
+      "date": "2023-02-08",
+      "year": 2023,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2023-01-18-que-es-chatgpt",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2023-01-18 Qué es ChatGPT",
+      "title": "Qué es ChatGPT",
+      "authors": [
+        "Mónica Cabrera-Pasadas"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "IA & ML",
+        "Productividad"
+      ],
+      "date": "2023-01-18",
+      "year": 2023,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2022-12-28-google-collab",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2022-12-28 Google Collab",
+      "title": "Google Collab",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Python",
+        "R"
+      ],
+      "date": "2022-12-28",
+      "year": 2022,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2022-12-07-cheat-sheet",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2022-12-07 Cheat sheet",
+      "title": "Cheat sheet",
+      "authors": [
+        "Carla Perpiñá-Clérigues"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Python",
+        "R"
+      ],
+      "date": "2022-12-07",
+      "year": 2022,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2022-12-02-quarto",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2022-12-02 Quarto",
+      "title": "Quarto",
+      "authors": [
+        "Carla Perpiñá-Clérigues"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Reproducibilidad",
+        "Productividad"
+      ],
+      "date": "2022-12-02",
+      "year": 2022,
+      "slideCount": 11,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png",
+        "11.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2022-11-30-como-leer-ficheros-masivos-rapidamente-en-r",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2022-11-30 Cómo leer ficheros masivos rápidamente en R",
+      "title": "Cómo leer ficheros masivos rápidamente en R",
+      "authors": [
+        "Mónica Cabrera-Pasadas"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "R",
+        "Productividad"
+      ],
+      "date": "2022-11-30",
+      "year": 2022,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2022-11-23-git-y-github",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2022-11-23 Git y GitHub",
+      "title": "Git y GitHub",
+      "authors": [],
+      "paperAuthor": "",
+      "tags": [
+        "Git & GitHub",
+        "Reproducibilidad"
+      ],
+      "date": "2022-11-23",
+      "year": 2022,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinforma2-2022-10-26-familiarizarse-con-la-bioinformatica",
+      "category": "bioinforma2",
+      "folder": "Bioinforma2/2022-10-26 Familiarizarse con la bioinformática",
+      "title": "Familiarizarse con la bioinformática",
+      "authors": [
+        "Cristina Muntañola Valero"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Fundamentos",
+        "Carrera & Recursos"
+      ],
+      "date": "2022-10-26",
+      "year": 2022,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    }
+  ],
+  "bioinfocomms": [
+    {
+      "id": "bioinfocomms-2026-05-27-katherin-otalora-amps-en-reptiles",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/2026-05-27 Katherin Otalora (AMPs en reptiles)",
+      "title": "Katherin Otalora (AMPs en reptiles)",
+      "authors": [
+        "Laia Diez-Ahijado"
+      ],
+      "paperAuthor": "Katherin Otalora",
+      "tags": [
+        "Proteínas",
+        "Inmunología"
+      ],
+      "date": "2026-05-27",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-2026-04-29-everardo-gutierrez-millan-triatoma-pallidipennis-y-chagas",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/2026-04-29 Everardo Gutiérrez-Millán (Triatoma pallidipennis y Chagas)",
+      "title": "Everardo Gutiérrez-Millán (Triatoma pallidipennis y Chagas)",
+      "authors": [
+        "Fabián Robledo"
+      ],
+      "paperAuthor": "Everardo Gutiérrez-Millán",
+      "tags": [
+        "Microbioma",
+        "Secuenciación"
+      ],
+      "date": "2026-04-29",
+      "year": 2026,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-2026-04-08-carolina-gomez-albarran-micotoxinas-y-kefir",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/2026-04-08 Carolina Gómez-Albarrán (Micotoxinas y kéfir)",
+      "title": "Carolina Gómez-Albarrán (Micotoxinas y kéfir)",
+      "authors": [
+        "Jorge Cervera García"
+      ],
+      "paperAuthor": "Carolina Gómez-Albarrán",
+      "tags": [
+        "Microbioma",
+        "Transcriptómica"
+      ],
+      "date": "2026-04-08",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-2026-03-26-pablo-castillo-garcia-digestion-anaerobia",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/2026-03-26 Pablo Castillo García (Digestión anaerobia)",
+      "title": "Pablo Castillo García (Digestión anaerobia)",
+      "authors": [
+        "Pablo Jiménez Barrios"
+      ],
+      "paperAuthor": "Pablo Castillo García",
+      "tags": [
+        "Microbioma",
+        "Estadística"
+      ],
+      "date": "2026-03-26",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-2026-01-28-jorge-martin-arana-ctdna-en-cancer-de-colon",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/2026-01-28 Jorge Martín-Arana (ctDNA en cáncer de colon)",
+      "title": "Jorge Martín-Arana (ctDNA en cáncer de colon)",
+      "authors": [
+        "Laia Diez-Ahijado"
+      ],
+      "paperAuthor": "Jorge Martín-Arana",
+      "tags": [
+        "Genómica",
+        "Secuenciación"
+      ],
+      "date": "2026-01-28",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-bioinfocomms-4-carolina-monzo-mosim",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/BioinfoComms 4 Carolina Monzó (MoSIM)",
+      "title": "BioinfoComms 4 Carolina Monzó (MoSIM)",
+      "authors": [],
+      "paperAuthor": "Carolina Monzó",
+      "tags": [
+        "Single-Cell",
+        "Transcriptómica"
+      ],
+      "date": "2025-06-12",
+      "year": 2025,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-bioinfocomms-3-carolina-monzo-long-reads",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/BioinfoComms 3 Carolina Monzó (long reads)",
+      "title": "BioinfoComms 3 Carolina Monzó (long reads)",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "Carolina Monzó",
+      "tags": [
+        "Secuenciación",
+        "Transcriptómica"
+      ],
+      "date": "2025-04-16",
+      "year": 2025,
+      "slideCount": 9,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-bioinfocomms-2-claudio-diaz-garcia",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/BioinfoComms 2 Claudio Díaz-García",
+      "title": "BioinfoComms 2 Claudio Díaz-García",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "Claudio Díaz-García",
+      "tags": [
+        "Microbioma",
+        "Proteínas"
+      ],
+      "date": "2025-02-19",
+      "year": 2025,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfocomms-bioinfocomms-1-lluis-bertrans",
+      "category": "bioinfocomms",
+      "folder": "BioinfoComms/BioinfoComms 1 Lluís Bertrans",
+      "title": "BioinfoComms 1 Lluís Bertrans",
+      "authors": [
+        "Fabián Robledo",
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "Lluís Bertrans",
+      "tags": [
+        "Microbioma",
+        "Genómica"
+      ],
+      "date": "2025-01-25",
+      "year": 2025,
+      "slideCount": 8,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png"
+      ],
+      "cover": "1.png"
+    }
+  ],
+  "bioinfopaths": [
+    {
+      "id": "bioinfopaths-2026-12-02-la-ia-y-los-llms-en-bioinformatica",
+      "category": "bioinfopaths",
+      "folder": "BioinfoPaths/2026-12-02 La IA y los LLMs en bioinformática",
+      "title": "La IA y los LLMs en bioinformática",
+      "authors": [
+        "Daniel González Camblor"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "IA & ML",
+        "Carrera & Recursos"
+      ],
+      "date": "2026-12-02",
+      "year": 2026,
+      "slideCount": 12,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png",
+        "11.png",
+        "12.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfopaths-2026-10-28-recursos-de-aprendizaje-rosalind",
+      "category": "bioinfopaths",
+      "folder": "BioinfoPaths/2026-10-28 Recursos de aprendizaje: Rosalind",
+      "title": "Recursos de aprendizaje: Rosalind",
+      "authors": [
+        "Fabián Robledo"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Carrera & Recursos",
+        "Python"
+      ],
+      "date": "2026-10-28",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfopaths-2026-05-13-becas-de-doctorado",
+      "category": "bioinfopaths",
+      "folder": "BioinfoPaths/2026-05-13 Becas de doctorado",
+      "title": "Becas de doctorado",
+      "authors": [
+        "Raquel Villar Roca"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Carrera & Recursos"
+      ],
+      "date": "2026-05-13",
+      "year": 2026,
+      "slideCount": 10,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png",
+        "8.png",
+        "9.png",
+        "10.png"
+      ],
+      "cover": "1.png"
+    },
+    {
+      "id": "bioinfopaths-2026-04-22-como-elegir-un-buen-laboratorio",
+      "category": "bioinfopaths",
+      "folder": "BioinfoPaths/2026-04-22 Cómo elegir un buen laboratorio",
+      "title": "Cómo elegir un buen laboratorio",
+      "authors": [
+        "Laia Diez-Ahijado"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Carrera & Recursos"
+      ],
+      "date": "2026-04-22",
+      "year": 2026,
+      "slideCount": 6,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png"
+      ],
+      "cover": "1.png"
+    }
+  ]
+}
