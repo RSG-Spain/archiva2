@@ -1,0 +1,84 @@
+name: Sync New Posts from Buffer
+
+on:
+  schedule:
+    # Every Thursday at 08:00 UTC (09:00 CET / 10:00 CEST), right after Wednesday publications
+    - cron: '0 8 * * 4'
+  workflow_dispatch:
+    inputs:
+      since_date:
+        description: 'Optional override start date (YYYY-MM-DD, exclusive)'
+        required: false
+        default: ''
+      dry_run:
+        description: 'Dry run only (log detected posts without creating a PR)'
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync-buffer:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.ARCHIVA_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Buffer sync script
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_CHANNEL_ID: ${{ secrets.BUFFER_CHANNEL_ID }}
+        run: |
+          ARGS=""
+          if [ -n "${{ inputs.since_date }}" ]; then
+            ARGS="$ARGS --since ${{ inputs.since_date }}"
+          fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            ARGS="$ARGS --dry-run"
+          fi
+          python3 scripts/sync_from_buffer.py $ARGS
+
+      - name: Open Pull Request if new posts were synced
+        if: inputs.dry_run != true
+        env:
+          GH_TOKEN: ${{ secrets.ARCHIVA_BOT_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+
+          BRANCH="sync/buffer-$(date -u +%Y%m%d-%H%M)"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git checkout -b "$BRANCH"
+          git add Bioinforma2 BioinfoComms BioinfoPaths metadata.json posts.json .buffer_sync_state.json
+          git commit -m "Sync new posts from Buffer ($(date -u +%Y-%m-%d))"
+          git push -u origin "$BRANCH"
+
+          BODY_FILE=".buffer_sync_summary.md"
+          if [ ! -f "$BODY_FILE" ]; then
+            echo "Automated sync of newly published posts from Buffer." > "$BODY_FILE"
+          fi
+
+          if ! gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Auto-sync: nuevos posts desde Buffer ($(date -u +%Y-%m-%d))" \
+            --body-file "$BODY_FILE"; then
+            echo "::warning::Could not auto-create PR (org policy restricts GITHUB_TOKEN PR creation). Open it manually: https://github.com/${{ github.repository }}/compare/main...${BRANCH}?expand=1"
+          fi
+
+          rm -f "$BODY_FILE"

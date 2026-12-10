@@ -37,7 +37,7 @@ jobs:
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          if ! git diff --quiet posts.json; then
+          if [ -n "$(git status --porcelain posts.json)" ]; then
             git add posts.json
             git commit -m "Auto-update posts.json"
             git push
