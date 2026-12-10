@@ -1,61 +1,373 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Archiva2</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0b0c10">
+    <title>Archiva2 — RSG-Spain</title>
+    <meta name="description"
+        content="Archivo interactivo de publicaciones de divulgación y formación bioinformática del Equipo de Comunicación Científica de RSG-Spain: Bioinforma2, BioinfoComms y BioinfoPaths.">
+    <link rel="icon" type="image/png" href="RSGSpain_white.png">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=20261209-9">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
 </head>
 
-<body>
-    <div class="app-container">
-        <header>
-            <img src="RSGSpain_white.png" alt="RSG-Spain Logo" class="rsg-logo">
-            <div class="logo" id="main-title">RSG-Spain | Archivo de Bioinforma2</div>
-            <p class="subtitle" id="main-subtitle">Aprendiendo bioinformática, un Bioinforma2 a la vez</p>
+<body data-category="bioinforma2">
+    <div class="ambient-bg" aria-hidden="true">
+        <div class="aurora-layer aurora-1"><div class="ambient-orb orb-1"></div></div>
+        <div class="aurora-layer aurora-2"><div class="ambient-orb orb-2"></div></div>
+        <div class="aurora-layer aurora-3"><div class="ambient-orb orb-3"></div></div>
+        <div class="aurora-layer aurora-4"><div class="ambient-orb orb-4"></div></div>
+        <canvas id="bg-canvas" class="bg-canvas"></canvas>
+        <div class="bg-grid-sheen"></div>
+        <div class="bg-grain"></div>
+        <div class="bg-vignette"></div>
+    </div>
+
+    <div class="app-shell">
+        <header class="site-header">
+            <div class="header-top">
+                <a href="#" id="brand-reset" class="brand-link" title="Volver al inicio">
+                    <img src="RSGSpain_white.png" alt="RSG-Spain Logo" class="rsg-logo">
+                </a>
+                <div class="header-stats" id="header-stats" aria-live="polite">
+                    Cargando archivo…
+                </div>
+            </div>
+
+            <div class="hero-copy">
+                <h1 class="main-title" id="main-title">RSG-Spain <span class="title-sep">|</span> Archivo de Bioinforma2</h1>
+                <p class="subtitle" id="main-subtitle">Aprendiendo bioinformática, un Bioinforma2 a la vez</p>
+            </div>
+
+            <!-- Category Tabs -->
+            <nav class="category-tabs" id="category-tabs" role="tablist" aria-label="Categorías de publicaciones">
+                <span class="cat-tab-indicator" id="cat-tab-indicator" aria-hidden="true"></span>
+                <button class="cat-tab" data-category="all" role="tab" aria-selected="false">
+                    <span class="cat-dot dot-all"></span>
+                    <span>Todos</span>
+                    <span class="cat-count" id="count-all">0</span>
+                </button>
+                <button class="cat-tab active" data-category="bioinforma2" role="tab" aria-selected="true">
+                    <span class="cat-dot dot-bioinforma2"></span>
+                    <span>Bioinforma2</span>
+                    <span class="cat-count" id="count-bioinforma2">0</span>
+                </button>
+                <button class="cat-tab" data-category="bioinfopaths" role="tab" aria-selected="false">
+                    <span class="cat-dot dot-bioinfopaths"></span>
+                    <span>BioinfoPaths</span>
+                    <span class="cat-count" id="count-bioinfopaths">0</span>
+                </button>
+                <button class="cat-tab" data-category="bioinfocomms" role="tab" aria-selected="false">
+                    <span class="cat-dot dot-bioinfocomms"></span>
+                    <span>BioinfoComms</span>
+                    <span class="cat-count" id="count-bioinfocomms">0</span>
+                </button>
+            </nav>
         </header>
 
-        <main>
-            <div class="search-container">
-                <input type="text" id="post-filter" placeholder="Buscar posts...">
-            </div>
-            <div class="swiper-container">
-                <div class="swiper-wrapper" id="swiper-wrapper">
-                    <!-- Slides will be injected here -->
+        <!-- Controls Toolbar -->
+        <section class="controls-wrapper" aria-label="Filtros y vista">
+            <!-- Mobile-only compact top row (folds all filters away so posts stay central) -->
+            <div class="mobile-controls-header">
+                <button type="button" class="mobile-filters-toggle" id="mobile-filters-toggle"
+                    aria-expanded="false" aria-controls="mobile-filters-fold">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="7" y1="12" x2="17" y2="12"></line>
+                        <line x1="10" y1="18" x2="14" y2="18"></line>
+                    </svg>
+                    <span>Filtros</span>
+                    <span class="mobile-filter-count hidden" id="mobile-filter-count">0</span>
+                    <svg class="trigger-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9"></polyline>
+                    </svg>
+                </button>
+
+                <div class="view-segmented mobile-view-segmented" role="group" aria-label="Modo de visualización móvil">
+                    <button type="button" class="view-btn active" data-view="carousel" title="Vista carrusel 3D"
+                        aria-pressed="true">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="7" y="4" width="10" height="16" rx="2" />
+                            <path d="M3 7v10M21 7v10" />
+                        </svg>
+                        <span>Carrusel</span>
+                    </button>
+                    <button type="button" class="view-btn" data-view="grid" title="Vista cuadrícula"
+                        aria-pressed="false">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                        </svg>
+                        <span>Cuadrícula</span>
+                    </button>
                 </div>
-                <div class="swiper-pagination"></div>
             </div>
-            <button id="content-toggle" class="toggle-button">Cambiar a BioinfoComms</button>
+
+            <div class="mobile-filters-fold" id="mobile-filters-fold">
+                <div class="mobile-filters-fold-inner">
+                    <div class="controls-bar">
+                        <div class="search-box">
+                            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <input type="text" id="post-filter" placeholder="Buscar título, tema o autor…" autocomplete="off"
+                                aria-label="Buscar publicaciones">
+                            <kbd class="search-kbd" id="search-kbd" title="Pulsa / para buscar">/</kbd>
+                            <button type="button" id="clear-search" class="clear-search-btn hidden" aria-label="Limpiar búsqueda">
+                                &times;
+                            </button>
+                        </div>
+
+                        <!-- Collapsible Filter Triggers (collapsed by default) -->
+                        <div class="filter-triggers" role="group" aria-label="Filtros desplegables">
+                            <button type="button" class="drawer-trigger" id="tags-trigger" data-panel="tags"
+                                aria-expanded="false" aria-controls="filter-drawer">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                                    <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                                </svg>
+                                <span>Temas</span>
+                                <span class="trigger-badge" id="tags-trigger-badge">0</span>
+                                <svg class="trigger-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </button>
+
+                            <button type="button" class="drawer-trigger" id="authors-trigger" data-panel="authors"
+                                aria-expanded="false" aria-controls="filter-drawer">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                    stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                                    <circle cx="12" cy="7" r="4"></circle>
+                                </svg>
+                                <span>Autores</span>
+                                <span class="trigger-badge" id="authors-trigger-badge">0</span>
+                                <svg class="trigger-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <polyline points="6 9 12 15 18 9"></polyline>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="year-pills" id="year-pills" role="group" aria-label="Filtrar por año">
+                            <!-- Populated dynamically -->
+                        </div>
+
+                        <div class="view-controls">
+                            <button type="button" id="sort-toggle" class="icon-pill-btn" title="Cambiar orden cronológico">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M11 5h10M11 9h7M11 13h4M3 17l3 3 3-3M6 18V4" />
+                                </svg>
+                                <span id="sort-label">Recientes</span>
+                            </button>
+
+                            <button type="button" id="mobile-filters-done" class="mobile-done-btn">
+                                Ver posts
+                            </button>
+
+                            <div class="view-segmented desktop-view-segmented" role="group" aria-label="Modo de visualización">
+                                <button type="button" class="view-btn active" data-view="carousel" title="Vista carrusel 3D"
+                                    aria-pressed="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect x="7" y="4" width="10" height="16" rx="2" />
+                                        <path d="M3 7v10M21 7v10" />
+                                    </svg>
+                                    <span>Carrusel</span>
+                                </button>
+                                <button type="button" class="view-btn" data-view="grid" title="Vista cuadrícula"
+                                    aria-pressed="false">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                                        <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                                        <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                                        <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                                    </svg>
+                                    <span>Cuadrícula</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Collapsible Filter Drawer (Tags / Authors) -->
+                    <div class="filter-drawer" id="filter-drawer" aria-hidden="true">
+                        <div class="filter-drawer-inner">
+                            <div class="drawer-panel" id="drawer-panel-content">
+                                <div class="drawer-header">
+                                    <span class="drawer-title" id="drawer-title">Temas</span>
+                                    <button type="button" class="drawer-close-btn" id="drawer-close-btn"
+                                        aria-label="Contraer filtros">Contraer &times;</button>
+                                </div>
+                                <div class="facet-cloud" id="facet-cloud" role="group" aria-label="Opciones de filtro">
+                                    <!-- Facet pills populated dynamically -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Active Filter Chips -->
+        <div class="active-filters-bar hidden" id="active-filters-bar" aria-live="polite"></div>
+
+        <div class="results-meta" id="results-meta" aria-live="polite"></div>
+
+        <main class="main-stage">
+            <!-- 3D Carousel View -->
+            <div class="carousel-stage" id="carousel-stage">
+                <div class="swiper swiper-container" id="posts-swiper">
+                    <div class="swiper-wrapper" id="swiper-wrapper">
+                        <!-- Slides injected here -->
+                    </div>
+                    <div class="swiper-button-prev" aria-label="Publicación anterior"></div>
+                    <div class="swiper-button-next" aria-label="Siguiente publicación"></div>
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+
+            <!-- Grid View -->
+            <div class="grid-stage hidden" id="grid-stage">
+                <div class="posts-grid" id="posts-grid">
+                    <!-- Grid cards injected here -->
+                </div>
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state hidden" id="empty-state">
+                <div class="empty-icon" aria-hidden="true">🔎</div>
+                <h3>No se encontraron publicaciones</h3>
+                <p id="empty-state-msg">Prueba con otro término de búsqueda o cambia el filtro de año.</p>
+                <button type="button" id="reset-filters-btn" class="reset-btn">Restablecer filtros</button>
+            </div>
         </main>
 
-        <footer>
-            <p>Hecho con ❤️ por el Equipo de Comunicación Científica (RSG-Spain)</p>  <!-- Truly! -->
+        <footer class="site-footer">
+            <p>Hecho con ❤️ por el <strong>Equipo de Comunicación Científica (RSG-Spain)</strong></p>
         </footer>
     </div>
 
-    <!-- Post Viewer Modal -->
-    <div id="post-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-button">&times;</span>
-            <div class="modal-header">
-                <h2 id="modal-title">Post Title</h2>
-                <span id="modal-date">Date</span>
+    <!-- Post Reader Modal -->
+    <div id="post-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+        <div class="modal-backdrop" id="modal-backdrop"></div>
+        <div class="modal-dialog">
+            <header class="modal-header">
+                <div class="modal-title-group">
+                    <div class="modal-badges">
+                        <span class="modal-cat-badge" id="modal-cat-badge">Bioinforma2</span>
+                        <span class="modal-date" id="modal-date"></span>
+                        <span class="modal-slide-counter" id="modal-slide-counter">1 / 1</span>
+                    </div>
+                    <h2 id="modal-title">Título del post</h2>
+                    <div class="modal-meta-row">
+                        <div class="modal-authors hidden" id="modal-authors"></div>
+                        <div class="modal-tags hidden" id="modal-tags"></div>
+                    </div>
+                </div>
+
+                <div class="modal-actions">
+                    <button type="button" id="reader-mode-btn" class="modal-action-btn"
+                        title="Cambiar entre vista de diapositivas y vista vertical">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="4" y="3" width="16" height="7" rx="1.5" />
+                            <rect x="4" y="14" width="16" height="7" rx="1.5" />
+                        </svg>
+                        <span id="reader-mode-label">Vista vertical</span>
+                    </button>
+                    <button type="button" id="share-post-btn" class="modal-action-btn" title="Copiar enlace directo">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
+                        </svg>
+                        <span>Enlace</span>
+                    </button>
+                    <button type="button" class="close-button" id="close-modal-btn" aria-label="Cerrar lector">
+                        &times;
+                    </button>
+                </div>
+            </header>
+
+            <!-- Slide-by-Slide Reader Mode -->
+            <div class="modal-carousel-reader" id="modal-carousel-reader">
+                <div class="slide-stage">
+                    <button type="button" class="stage-nav stage-prev" id="slide-prev-btn"
+                        aria-label="Diapositiva anterior">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="stage-image-frame" id="stage-image-frame">
+                        <img id="active-slide-img" src="" alt="" />
+                    </div>
+
+                    <button type="button" class="stage-nav stage-next" id="slide-next-btn"
+                        aria-label="Siguiente diapositiva">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="reader-footer-bar">
+                    <button type="button" class="mobile-stage-nav" id="mobile-prev-btn"
+                        aria-label="Diapositiva anterior">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+
+                    <div class="thumbnail-strip" id="thumbnail-strip" role="listbox" aria-label="Diapositivas">
+                        <!-- Thumbnails injected here -->
+                    </div>
+
+                    <button type="button" class="mobile-stage-nav" id="mobile-next-btn"
+                        aria-label="Siguiente diapositiva">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                </div>
             </div>
-            <div class="modal-body">
+
+            <!-- Vertical Scroll Reader Mode -->
+            <div class="modal-vertical-reader hidden" id="modal-vertical-reader">
                 <div class="post-images" id="post-images">
-                    <!-- Images will be injected here -->
+                    <!-- Stacked slides injected here -->
                 </div>
             </div>
         </div>
     </div>
 
+    <!-- Toast Notification -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-    <script src="script.js?v=20251216-3"></script>
+    <script src="script.js?v=20261209-9"></script></script></script>
 </body>
 
 </html>
