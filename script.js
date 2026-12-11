@@ -172,6 +172,18 @@ document.addEventListener('DOMContentLoaded', () => {
             .join('/');
     }
 
+    function encodeRelativePath(relPath) {
+        return String(relPath || '')
+            .split('/')
+            .map(seg => encodeURIComponent(seg))
+            .join('/');
+    }
+
+    function getCoverSrc(post) {
+        if (post.thumb) return encodeRelativePath(post.thumb);
+        return encodePath(post.folder, post.cover);
+    }
+
     function formatDateEs(dateStr) {
         if (!dateStr) return 'Archivo clásico';
         const parts = dateStr.split('-');
@@ -603,19 +615,23 @@ document.addEventListener('DOMContentLoaded', () => {
         if (hasUndated) addPill('classic', 'Sin fecha');
     }
 
-    function buildCardHtml(post, isCarousel) {
+    function buildCardHtml(post, isCarousel, index = 0) {
         const meta = getCategoryMeta(post.category);
-        const coverSrc = encodePath(post.folder, post.cover);
+        const coverSrc = getCoverSrc(post);
         const showCategoryBadge = currentCategory === 'all';
         const slideCount = post.slideCount || post.images.length;
         const dateLabel = formatDateEs(post.date);
+        const eagerLimit = isCarousel ? 5 : 6;
+        const isPriority = index < eagerLimit;
+        const loadingAttr = isPriority ? 'eager' : 'lazy';
+        const priorityAttr = index < 2 ? ' fetchpriority="high"' : '';
         const tagsHtml = (post.tags || [])
             .map(t => `<button type="button" class="card-tag-chip" data-tag="${escapeHtml(t)}">#${escapeHtml(t)}</button>`)
             .join('');
 
         return `
             <div class="card-cover" style="--card-accent-1: ${meta.accent1}; --card-accent-2: ${meta.accent2};">
-                <img src="${coverSrc}" alt="${escapeHtml(post.title)}" loading="${isCarousel ? 'eager' : 'lazy'}">
+                <img src="${coverSrc}" alt="${escapeHtml(post.title)}" loading="${loadingAttr}" decoding="async"${priorityAttr}>
                 <div class="card-badge-row">
                     <span class="slide-count-pill">${slideCount} slides</span>
                 </div>
@@ -702,11 +718,12 @@ document.addEventListener('DOMContentLoaded', () => {
 
     function renderCarousel(posts, enterDir = 0) {
         swiperWrapper.innerHTML = '';
+        const frag = document.createDocumentFragment();
 
         posts.forEach((post, index) => {
             const slide = document.createElement('div');
             slide.className = 'swiper-slide';
-            slide.innerHTML = buildCardHtml(post, true);
+            slide.innerHTML = buildCardHtml(post, true, index);
             wireCardTagClicks(slide);
 
             slide.addEventListener('click', () => {
@@ -717,8 +734,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
 
-            swiperWrapper.appendChild(slide);
+            frag.appendChild(slide);
         });
+
+        swiperWrapper.appendChild(frag);
 
         swiperInstance = new Swiper('#posts-swiper', {
             effect: 'coverflow',
@@ -761,11 +780,12 @@ document.addEventListener('DOMContentLoaded', () => {
     function renderGrid(posts, enterDir = 0) {
         postsGrid.innerHTML = '';
         const shouldAnimate = enterDir !== 0 && !prefersReducedMotion();
+        const frag = document.createDocumentFragment();
 
         posts.forEach((post, index) => {
             const card = document.createElement('article');
             card.className = 'grid-card';
-            if (shouldAnimate && index < 16) {
+            if (shouldAnimate && index < 12) {
                 card.classList.add('card-enter');
                 card.style.setProperty('--stagger', String(index));
                 card.style.setProperty('--enter-x', `${enterDir > 0 ? 18 : -18}px`);
@@ -773,7 +793,7 @@ document.addEventListener('DOMContentLoaded', () => {
             card.tabIndex = 0;
             card.setAttribute('role', 'button');
             card.setAttribute('aria-label', `Abrir publicación ${post.title}`);
-            card.innerHTML = buildCardHtml(post, false);
+            card.innerHTML = buildCardHtml(post, false, index);
             wireCardTagClicks(card);
 
             card.addEventListener('click', () => openModal(post));
@@ -784,8 +804,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             });
 
-            postsGrid.appendChild(card);
+            frag.appendChild(card);
         });
+
+        postsGrid.appendChild(frag);
     }
 
     // Choreographed Category Switching
@@ -907,7 +929,8 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Search
+    // Search (debounced so typing fast doesn't rebuild Swiper on every keystroke)
+    let searchDebounceTimer = null;
     function updateSearchUI() {
         const hasVal = filterInput.value.length > 0;
         clearSearchBtn.classList.toggle('hidden', !hasVal);
@@ -917,11 +940,15 @@ document.addEventListener('DOMContentLoaded', () => {
     filterInput.addEventListener('input', e => {
         currentSearch = e.target.value;
         updateSearchUI();
-        renderActiveFilterChips();
-        renderPosts();
+        clearTimeout(searchDebounceTimer);
+        searchDebounceTimer = setTimeout(() => {
+            renderActiveFilterChips();
+            renderPosts();
+        }, 120);
     });
 
     clearSearchBtn.addEventListener('click', () => {
+        clearTimeout(searchDebounceTimer);
         filterInput.value = '';
         currentSearch = '';
         updateSearchUI();
@@ -1317,13 +1344,23 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // === LIVING BIOLUMINESCENT BACKGROUND ENGINE ===
+    // === LIVING BIOLUMINESCENT BACKGROUND ENGINE (Hardware-Adaptive, Zero-Alloc Sprites) ===
     bgEngine = initLivingBackground(currentCategory);
 
     function initLivingBackground(initialCategory) {
         const canvas = document.getElementById('bg-canvas');
         if (!canvas || !canvas.getContext) return null;
         const ctx = canvas.getContext('2d', { alpha: true });
+
+        // Auto-detect constrained hardware (low core count or RAM)
+        const lowHardware =
+            (typeof navigator.hardwareConcurrency === 'number' && navigator.hardwareConcurrency <= 4) ||
+            (typeof navigator.deviceMemory === 'number' && navigator.deviceMemory <= 4);
+
+        let perfLite = lowHardware;
+        if (perfLite) {
+            document.body.classList.add('perf-lite');
+        }
 
         const PALETTES = {
             all: [
@@ -1351,214 +1388,265 @@ document.addEventListener('DOMContentLoaded', () => {
         const clonePalette = p => p.map(c => [...c]);
         let currentPal = clonePalette(PALETTES[initialCategory] || PALETTES.bioinforma2);
         let targetPal = clonePalette(currentPal);
+        let spritePalSnapshot = null;
+
+        // Pre-rendered 64x64 glowing orb sprites (eliminates ~50 radialGradient allocations/frame)
+        const SPRITE_SIZE = 64;
+        const HALF_SPRITE = SPRITE_SIZE / 2;
+        const nodeSprites = [0, 1, 2].map(() => {
+            const c = document.createElement('canvas');
+            c.width = SPRITE_SIZE;
+            c.height = SPRITE_SIZE;
+            return c;
+        });
 
         let width = 0;
         let height = 0;
-        let dpr = 1;
         let nodes = [];
         let ripples = [];
         let rafId = null;
         let isPaused = false;
+        let scrollPauseTimer = null;
+        let isScrolling = false;
         let time = 0;
-        let lastFrameTime = performance.now();
+        let lastRenderTime = performance.now();
+        let slowFrameStreak = 0;
+
+        // Reusable point buffers for the DNA helix (zero array allocations per frame)
+        let strandAX = new Float32Array(0);
+        let strandAY = new Float32Array(0);
+        let strandBX = new Float32Array(0);
+        let strandBY = new Float32Array(0);
+        let helixSteps = 0;
 
         // Smooth pointer state (desktop only)
         const pointer = { x: -9999, y: -9999, tx: -9999, ty: -9999, active: false, strength: 0 };
 
+        function rgba(rgb, alpha) {
+            return `rgba(${rgb[0] | 0},${rgb[1] | 0},${rgb[2] | 0},${alpha})`;
+        }
+
+        function rebuildSprites(force = false) {
+            if (!force && spritePalSnapshot) {
+                let maxDiff = 0;
+                for (let i = 0; i < 3; i++) {
+                    for (let j = 0; j < 3; j++) {
+                        const d = Math.abs(currentPal[i][j] - spritePalSnapshot[i][j]);
+                        if (d > maxDiff) maxDiff = d;
+                    }
+                }
+                if (maxDiff < 3) return;
+            }
+            spritePalSnapshot = clonePalette(currentPal);
+            for (let i = 0; i < 3; i++) {
+                const sctx = nodeSprites[i].getContext('2d');
+                sctx.clearRect(0, 0, SPRITE_SIZE, SPRITE_SIZE);
+                const col = currentPal[i];
+                const g = sctx.createRadialGradient(
+                    HALF_SPRITE, HALF_SPRITE, 0,
+                    HALF_SPRITE, HALF_SPRITE, HALF_SPRITE
+                );
+                g.addColorStop(0, 'rgba(255,255,255,0.68)');
+                g.addColorStop(0.16, rgba(col, 0.7));
+                g.addColorStop(0.45, rgba(col, 0.22));
+                g.addColorStop(1, 'rgba(0,0,0,0)');
+                sctx.fillStyle = g;
+                sctx.fillRect(0, 0, SPRITE_SIZE, SPRITE_SIZE);
+            }
+        }
+
         function buildNodes() {
-            const mobile = window.innerWidth <= 640;
-            const count = mobile ? 22 : Math.min(48, Math.max(30, Math.floor((width * height) / 28000)));
+            const mobile = width <= 640;
+            const maxNodes = mobile ? 16 : (perfLite ? 24 : 38);
+            const minNodes = mobile ? 14 : (perfLite ? 18 : 26);
+            const count = Math.min(maxNodes, Math.max(minNodes, Math.floor((width * height) / 36000)));
             nodes = Array.from({ length: count }, (_, i) => ({
                 x: Math.random() * width,
                 y: Math.random() * height,
-                vx: (Math.random() - 0.5) * (mobile ? 0.16 : 0.24),
-                vy: (Math.random() - 0.5) * (mobile ? 0.14 : 0.2),
-                radius: 1.3 + Math.random() * (mobile ? 1.8 : 2.3),
+                vx: (Math.random() - 0.5) * (mobile ? 0.16 : 0.22),
+                vy: (Math.random() - 0.5) * (mobile ? 0.14 : 0.19),
+                radius: 1.4 + Math.random() * (mobile ? 1.6 : 2.1),
                 phase: Math.random() * Math.PI * 2,
-                speed: 0.6 + Math.random() * 1.1,
+                speed: 0.55 + Math.random() * 1.0,
                 colorIdx: i % 3,
-                depth: 0.45 + Math.random() * 0.55,
+                depth: 0.48 + Math.random() * 0.52,
             }));
         }
 
         function resize() {
-            dpr = Math.min(window.devicePixelRatio || 1, 2);
+            // DPR=1 cuts pixel fill rate by 75% on Retina displays while soft ambient visuals stay identical
             width = window.innerWidth;
             height = window.innerHeight;
-            canvas.width = Math.floor(width * dpr);
-            canvas.height = Math.floor(height * dpr);
-            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            canvas.width = Math.max(1, Math.floor(width));
+            canvas.height = Math.max(1, Math.floor(height));
+
+            const mobile = width <= 640;
+            helixSteps = mobile ? 26 : (perfLite ? 34 : 46);
+            strandAX = new Float32Array(helixSteps + 1);
+            strandAY = new Float32Array(helixSteps + 1);
+            strandBX = new Float32Array(helixSteps + 1);
+            strandBY = new Float32Array(helixSteps + 1);
+
             buildNodes();
+            rebuildSprites(true);
             if (prefersReducedMotion()) {
                 drawFrame(0);
             }
         }
 
-        function rgba(rgb, alpha) {
-            return `rgba(${rgb[0] | 0}, ${rgb[1] | 0}, ${rgb[2] | 0}, ${alpha})`;
-        }
-
         function lerpPalettes(dtFactor) {
-            const rate = Math.min(1, 0.045 * dtFactor);
+            const rate = Math.min(1, 0.055 * dtFactor);
+            let changed = false;
             for (let i = 0; i < 3; i++) {
                 for (let j = 0; j < 3; j++) {
-                    currentPal[i][j] += (targetPal[i][j] - currentPal[i][j]) * rate;
+                    const diff = targetPal[i][j] - currentPal[i][j];
+                    if (Math.abs(diff) > 0.15) {
+                        currentPal[i][j] += diff * rate;
+                        changed = true;
+                    }
                 }
             }
+            if (changed) rebuildSprites(false);
         }
 
-        // Flowing dual-strand DNA-inspired harmonic aurora ribbon
+        // Flowing dual-strand DNA-inspired harmonic aurora ribbon (2 gradients/frame total)
         function drawHelixRibbon(t) {
             const mobile = width <= 640;
-            const steps = mobile ? 36 : 64;
+            const steps = helixSteps;
             const amp = mobile ? Math.min(34, height * 0.042) : Math.min(54, height * 0.068);
             const baseStartY = height * 0.72;
             const baseEndY = height * 0.26;
             const freq = mobile ? 0.0095 : 0.0058;
             const scrollShift = (window.scrollY || 0) * 0.08;
-
-            const strandA = [];
-            const strandB = [];
+            const spanW = width + 80;
 
             for (let i = 0; i <= steps; i++) {
                 const u = i / steps;
-                const x = -40 + (width + 80) * u;
+                const x = -40 + spanW * u;
                 const spineY = baseStartY + (baseEndY - baseStartY) * u - scrollShift;
                 const drift = Math.sin(u * 4.2 + t * 0.35) * (amp * 0.35);
                 const phase = x * freq - t * 0.55;
-                const yA = spineY + drift + Math.sin(phase) * amp;
-                const yB = spineY + drift + Math.sin(phase + Math.PI) * amp;
-                const depthCos = Math.cos(phase);
-                strandA.push({ x, y: yA, depth: depthCos });
-                strandB.push({ x, y: yB, depth: -depthCos });
+                const s = Math.sin(phase) * amp;
+                strandAX[i] = x;
+                strandAY[i] = spineY + drift + s;
+                strandBX[i] = x;
+                strandBY[i] = spineY + drift - s;
             }
 
-            // Whisper-thin base-pair cross-rungs connecting the two harmonic strands
-            const rungStride = mobile ? 4 : 3;
+            // Batched whisper-thin base-pair cross-rungs (0 gradient allocations!)
+            const rungStride = mobile ? 3 : 2;
+            ctx.beginPath();
             for (let i = 2; i < steps - 1; i += rungStride) {
-                const a = strandA[i];
-                const b = strandB[i];
-                const spanRatio = Math.abs(a.y - b.y) / (amp * 2);
-                const rungAlpha = 0.025 + spanRatio * 0.065;
-                const grad = ctx.createLinearGradient(a.x, a.y, b.x, b.y);
-                grad.addColorStop(0, rgba(currentPal[0], rungAlpha));
-                grad.addColorStop(0.5, rgba(currentPal[2], rungAlpha * 0.85));
-                grad.addColorStop(1, rgba(currentPal[1], rungAlpha));
+                ctx.moveTo(strandAX[i], strandAY[i]);
+                ctx.lineTo(strandBX[i], strandBY[i]);
+            }
+            ctx.strokeStyle = rgba(currentPal[2], 0.068);
+            ctx.lineWidth = 1;
+            ctx.stroke();
 
-                ctx.beginPath();
-                ctx.moveTo(a.x, a.y);
-                ctx.lineTo(b.x, b.y);
-                ctx.strokeStyle = grad;
-                ctx.lineWidth = 1;
-                ctx.stroke();
-
-                // Tiny bioluminescent anchor dot at strand peaks
-                if (spanRatio > 0.55) {
-                    ctx.beginPath();
-                    ctx.arc(a.x, a.y, 1.8, 0, Math.PI * 2);
-                    ctx.fillStyle = rgba(currentPal[0], 0.28 * spanRatio);
-                    ctx.fill();
-
-                    ctx.beginPath();
-                    ctx.arc(b.x, b.y, 1.8, 0, Math.PI * 2);
-                    ctx.fillStyle = rgba(currentPal[1], 0.28 * spanRatio);
-                    ctx.fill();
+            // Batched bioluminescent anchor dots along strand peaks
+            ctx.fillStyle = rgba(currentPal[0], 0.24);
+            ctx.beginPath();
+            for (let i = 2; i < steps - 1; i += rungStride) {
+                if (Math.abs(strandAY[i] - strandBY[i]) > amp * 1.1) {
+                    ctx.moveTo(strandAX[i] + 1.8, strandAY[i]);
+                    ctx.arc(strandAX[i], strandAY[i], 1.8, 0, Math.PI * 2);
                 }
             }
+            ctx.fill();
 
-            // Draw glowing silk ribbon strands (outer atmospheric bloom + inner luminous thread)
-            const drawStrand = (pts, rgb1, rgb2) => {
+            ctx.fillStyle = rgba(currentPal[1], 0.24);
+            ctx.beginPath();
+            for (let i = 2; i < steps - 1; i += rungStride) {
+                if (Math.abs(strandAY[i] - strandBY[i]) > amp * 1.1) {
+                    ctx.moveTo(strandBX[i] + 1.8, strandBY[i]);
+                    ctx.arc(strandBX[i], strandBY[i], 1.8, 0, Math.PI * 2);
+                }
+            }
+            ctx.fill();
+
+            const drawStrand = (xs, ys, rgb1, rgb2) => {
                 const grad = ctx.createLinearGradient(0, baseStartY, width, baseEndY);
-                grad.addColorStop(0, rgba(rgb1, 0.0));
+                grad.addColorStop(0, rgba(rgb1, 0));
                 grad.addColorStop(0.18, rgba(rgb1, 0.22));
                 grad.addColorStop(0.55, rgba(rgb2, 0.26));
                 grad.addColorStop(0.86, rgba(rgb1, 0.18));
-                grad.addColorStop(1, rgba(rgb2, 0.0));
+                grad.addColorStop(1, rgba(rgb2, 0));
 
-                const tracePath = () => {
-                    ctx.beginPath();
-                    ctx.moveTo(pts[0].x, pts[0].y);
-                    for (let i = 1; i < pts.length - 1; i++) {
-                        const xc = (pts[i].x + pts[i + 1].x) * 0.5;
-                        const yc = (pts[i].y + pts[i + 1].y) * 0.5;
-                        ctx.quadraticCurveTo(pts[i].x, pts[i].y, xc, yc);
-                    }
-                    const last = pts[pts.length - 1];
-                    ctx.lineTo(last.x, last.y);
-                };
+                ctx.beginPath();
+                ctx.moveTo(xs[0], ys[0]);
+                for (let i = 1; i < steps; i++) {
+                    const xc = (xs[i] + xs[i + 1]) * 0.5;
+                    const yc = (ys[i] + ys[i + 1]) * 0.5;
+                    ctx.quadraticCurveTo(xs[i], ys[i], xc, yc);
+                }
+                ctx.lineTo(xs[steps], ys[steps]);
 
-                // Soft volumetric halo pass
-                tracePath();
                 ctx.strokeStyle = grad;
                 ctx.lineWidth = mobile ? 9 : 13;
                 ctx.globalAlpha = 0.24;
                 ctx.stroke();
 
-                // Crisp silk filament pass
-                tracePath();
-                ctx.strokeStyle = grad;
                 ctx.lineWidth = 1.4;
                 ctx.globalAlpha = 0.85;
                 ctx.stroke();
                 ctx.globalAlpha = 1;
             };
 
-            drawStrand(strandA, currentPal[0], currentPal[2]);
-            drawStrand(strandB, currentPal[1], currentPal[0]);
+            drawStrand(strandAX, strandAY, currentPal[0], currentPal[2]);
+            drawStrand(strandBX, strandBY, currentPal[1], currentPal[0]);
         }
 
-        // Bioluminescent network constellation (echoes RSG-Spain network logo)
+        // Bioluminescent network constellation (zero radial gradients per frame — uses cached sprites!)
         function drawConstellation(t, dtFactor) {
             const mobile = width <= 640;
-            const linkDist = mobile ? 115 : 155;
+            const linkDist = mobile ? 115 : 150;
             const linkDistSq = linkDist * linkDist;
-            const pointerDist = 175;
+            const pointerDistSq = 175 * 175;
+            const usePointer = !mobile && !perfLite;
 
-            // Smooth pointer tracking
-            if (pointer.active) {
-                pointer.x += (pointer.tx - pointer.x) * 0.1;
-                pointer.y += (pointer.ty - pointer.y) * 0.1;
-                pointer.strength = Math.min(1, pointer.strength + 0.06 * dtFactor);
-            } else {
-                pointer.strength = Math.max(0, pointer.strength - 0.04 * dtFactor);
+            if (usePointer) {
+                if (pointer.active) {
+                    pointer.x += (pointer.tx - pointer.x) * 0.12;
+                    pointer.y += (pointer.ty - pointer.y) * 0.12;
+                    pointer.strength = Math.min(1, pointer.strength + 0.08 * dtFactor);
+                } else {
+                    pointer.strength = Math.max(0, pointer.strength - 0.05 * dtFactor);
+                }
+
+                if (pointer.strength > 0.02) {
+                    const auraSize = 360;
+                    ctx.globalAlpha = 0.14 * pointer.strength;
+                    ctx.drawImage(
+                        nodeSprites[1],
+                        pointer.x - auraSize * 0.5,
+                        pointer.y - auraSize * 0.5,
+                        auraSize,
+                        auraSize
+                    );
+                    ctx.globalAlpha = 1;
+                }
             }
 
-            // Soft luminous pointer aura on desktop
-            if (!mobile && pointer.strength > 0.01) {
-                const aura = ctx.createRadialGradient(
-                    pointer.x, pointer.y, 0,
-                    pointer.x, pointer.y, 190
-                );
-                aura.addColorStop(0, rgba(currentPal[1], 0.11 * pointer.strength));
-                aura.addColorStop(0.5, rgba(currentPal[0], 0.045 * pointer.strength));
-                aura.addColorStop(1, 'rgba(0, 0, 0, 0)');
-                ctx.fillStyle = aura;
-                ctx.beginPath();
-                ctx.arc(pointer.x, pointer.y, 190, 0, Math.PI * 2);
-                ctx.fill();
-            }
-
-            // Update node drift
+            // Update positions
             for (let i = 0; i < nodes.length; i++) {
                 const n = nodes[i];
                 if (dtFactor > 0) {
                     n.x += (n.vx + Math.sin(t * 0.4 + n.phase) * 0.08) * dtFactor;
                     n.y += (n.vy + Math.cos(t * 0.35 + n.phase) * 0.07) * dtFactor;
 
-                    // Gentle fluid nudge around desktop cursor
-                    if (!mobile && pointer.strength > 0.05) {
+                    if (usePointer && pointer.strength > 0.05) {
                         const dx = n.x - pointer.x;
                         const dy = n.y - pointer.y;
                         const d2 = dx * dx + dy * dy;
                         if (d2 > 1 && d2 < 24000) {
-                            const d = Math.sqrt(d2);
-                            const push = ((155 - d) / 155) * 0.18 * pointer.strength * dtFactor;
-                            n.x += (dx / d) * push;
-                            n.y += (dy / d) * push;
+                            const invD = 1 / Math.sqrt(d2);
+                            const push = (1 - d2 / 24000) * 0.2 * pointer.strength * dtFactor;
+                            n.x += dx * invD * push;
+                            n.y += dy * invD * push;
                         }
                     }
 
-                    // Seamless wrap around viewport edges
                     if (n.x < -30) n.x = width + 30;
                     else if (n.x > width + 30) n.x = -30;
                     if (n.y < -30) n.y = height + 30;
@@ -1566,7 +1654,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
             }
 
-            // Gossamer links between neighboring nodes
+            // Gossamer links (no Math.sqrt inside O(N^2) loop!)
             ctx.lineWidth = 0.85;
             for (let i = 0; i < nodes.length; i++) {
                 const a = nodes[i];
@@ -1576,61 +1664,52 @@ document.addEventListener('DOMContentLoaded', () => {
                     const dy = a.y - b.y;
                     const d2 = dx * dx + dy * dy;
                     if (d2 < linkDistSq) {
-                        const ratio = 1 - Math.sqrt(d2) / linkDist;
-                        const alpha = ratio * ratio * 0.17;
+                        const falloff = 1 - d2 / linkDistSq;
                         ctx.beginPath();
                         ctx.moveTo(a.x, a.y);
                         ctx.lineTo(b.x, b.y);
-                        ctx.strokeStyle = rgba(currentPal[a.colorIdx], alpha);
+                        ctx.strokeStyle = rgba(currentPal[a.colorIdx], falloff * 0.16);
                         ctx.stroke();
                     }
                 }
 
-                // Delicate filament from cursor to nearby nodes
-                if (!mobile && pointer.strength > 0.05) {
+                if (usePointer && pointer.strength > 0.05) {
                     const dx = a.x - pointer.x;
                     const dy = a.y - pointer.y;
-                    const d = Math.hypot(dx, dy);
-                    if (d < pointerDist) {
-                        const ratio = 1 - d / pointerDist;
+                    const d2 = dx * dx + dy * dy;
+                    if (d2 < pointerDistSq) {
+                        const falloff = 1 - d2 / pointerDistSq;
                         ctx.beginPath();
                         ctx.moveTo(a.x, a.y);
                         ctx.lineTo(pointer.x, pointer.y);
-                        ctx.strokeStyle = rgba(currentPal[1], ratio * ratio * 0.22 * pointer.strength);
+                        ctx.strokeStyle = rgba(currentPal[1], falloff * 0.2 * pointer.strength);
                         ctx.stroke();
                     }
                 }
             }
 
-            // Bioluminescent node glows
+            // Stamp pre-rendered bioluminescent node sprites (fast GPU blit, 0 allocations)
             for (let i = 0; i < nodes.length; i++) {
                 const n = nodes[i];
                 const pulse = 0.55 + 0.45 * Math.sin(t * n.speed + n.phase);
-                const col = currentPal[n.colorIdx];
-                const haloR = n.radius * (3.6 + pulse * 1.4);
-
-                const g = ctx.createRadialGradient(n.x, n.y, 0, n.x, n.y, haloR);
-                g.addColorStop(0, rgba(col, 0.55 * n.depth * pulse));
-                g.addColorStop(0.45, rgba(col, 0.16 * n.depth * pulse));
-                g.addColorStop(1, 'rgba(0, 0, 0, 0)');
-                ctx.fillStyle = g;
-                ctx.beginPath();
-                ctx.arc(n.x, n.y, haloR, 0, Math.PI * 2);
-                ctx.fill();
-
-                ctx.beginPath();
-                ctx.arc(n.x, n.y, n.radius * 0.72, 0, Math.PI * 2);
-                ctx.fillStyle = rgba([255, 255, 255], 0.42 * n.depth * pulse);
-                ctx.fill();
+                const size = n.radius * (7.2 + pulse * 2.6);
+                ctx.globalAlpha = n.depth * pulse * 0.92;
+                ctx.drawImage(
+                    nodeSprites[n.colorIdx],
+                    n.x - size * 0.5,
+                    n.y - size * 0.5,
+                    size,
+                    size
+                );
             }
+            ctx.globalAlpha = 1;
         }
 
-        // Expanding chromatic pulse ring on category switch
         function drawRipples(dtFactor) {
             const maxR = Math.hypot(width, height) * 0.95;
             for (let i = ripples.length - 1; i >= 0; i--) {
                 const r = ripples[i];
-                r.progress += 0.017 * dtFactor;
+                r.progress += 0.018 * dtFactor;
                 if (r.progress >= 1) {
                     ripples.splice(i, 1);
                     continue;
@@ -1642,7 +1721,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 ctx.beginPath();
                 ctx.arc(r.x, r.y, radius, 0, Math.PI * 2);
                 ctx.strokeStyle = rgba(r.color, alpha);
-                ctx.lineWidth = 2 + (1 - r.progress) * 18;
+                ctx.lineWidth = 2 + (1 - r.progress) * 16;
                 ctx.stroke();
             }
         }
@@ -1660,18 +1739,43 @@ document.addEventListener('DOMContentLoaded', () => {
                 rafId = null;
                 return;
             }
-            const dt = Math.min(48, now - lastFrameTime);
-            lastFrameTime = now;
+            rafId = requestAnimationFrame(loop);
+
+            // Pause background repaint while actively scrolling so scroll stays locked at 60fps
+            if (isScrolling) return;
+
+            // Smooth ambient frame pacing: ~36fps normal, ~24fps on low-power/mobile
+            const minFrameMs = (perfLite || width <= 640) ? 40 : 27;
+            const elapsed = now - lastRenderTime;
+            if (elapsed < minFrameMs) return;
+
+            const t0 = performance.now();
+            const dt = Math.min(64, elapsed);
+            lastRenderTime = now;
             const dtFactor = dt / 16.6667;
             time += dt * 0.001;
 
             drawFrame(dtFactor);
-            rafId = requestAnimationFrame(loop);
+
+            // Dynamic watchdog: if rendering itself ever takes >12ms repeatedly, step into perf-lite
+            if (!perfLite) {
+                const workMs = performance.now() - t0;
+                if (workMs > 12) {
+                    slowFrameStreak += 1;
+                    if (slowFrameStreak >= 8) {
+                        perfLite = true;
+                        document.body.classList.add('perf-lite');
+                        resize();
+                    }
+                } else {
+                    slowFrameStreak = 0;
+                }
+            }
         }
 
         function start() {
             if (rafId !== null || isPaused || document.hidden || prefersReducedMotion()) return;
-            lastFrameTime = performance.now();
+            lastRenderTime = performance.now();
             rafId = requestAnimationFrame(loop);
         }
 
@@ -1682,9 +1786,8 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
 
-        // Desktop pointer events
         window.addEventListener('pointermove', e => {
-            if (e.pointerType !== 'mouse') return;
+            if (e.pointerType !== 'mouse' || perfLite) return;
             if (!pointer.active) {
                 pointer.x = e.clientX;
                 pointer.y = e.clientY;
@@ -1698,6 +1801,15 @@ document.addEventListener('DOMContentLoaded', () => {
             pointer.active = false;
         }, { passive: true });
 
+        window.addEventListener('scroll', () => {
+            isScrolling = true;
+            clearTimeout(scrollPauseTimer);
+            scrollPauseTimer = setTimeout(() => {
+                isScrolling = false;
+                lastRenderTime = performance.now();
+            }, 130);
+        }, { passive: true });
+
         document.addEventListener('visibilitychange', () => {
             if (document.hidden) stop();
             else start();
@@ -1706,7 +1818,7 @@ document.addEventListener('DOMContentLoaded', () => {
         let resizeTimer = null;
         window.addEventListener('resize', () => {
             clearTimeout(resizeTimer);
-            resizeTimer = setTimeout(resize, 140);
+            resizeTimer = setTimeout(resize, 150);
         });
 
         resize();
@@ -1728,6 +1840,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 }
                 if (prefersReducedMotion()) {
                     currentPal = clonePalette(next);
+                    rebuildSprites(true);
                     drawFrame(0);
                 }
             },

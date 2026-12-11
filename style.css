@@ -133,58 +133,79 @@ body.modal-open {
 .aurora-layer {
     position: absolute;
     inset: 0;
-    will-change: transform;
-    transition: transform 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+    transition: transform 1.2s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
+/* Pre-softened multi-stop radial gradients replace filter:blur(115px) + mix-blend-mode:screen
+   for identical lush aurora glow at a fraction of the GPU cost on low-end hardware. */
 .ambient-orb {
     position: absolute;
-    border-radius: 44% 56% 52% 48% / 46% 42% 58% 54%;
-    filter: blur(115px);
-    mix-blend-mode: screen;
-    will-change: transform, background, opacity;
-    transition:
-        background 1s cubic-bezier(0.22, 1, 0.36, 1),
-        opacity 0.9s ease;
+    border-radius: 50%;
+    will-change: transform;
+    transition: opacity 0.9s ease;
 }
 
 .orb-1 {
-    width: min(68vw, 720px);
-    height: min(62vw, 620px);
-    top: -18%;
-    left: -12%;
-    opacity: 0.27;
-    background: radial-gradient(circle at 35% 35%, var(--accent-1) 0%, transparent 70%);
+    width: min(92vw, 960px);
+    height: min(82vw, 840px);
+    top: -28%;
+    left: -20%;
+    opacity: 0.34;
+    background: radial-gradient(
+        circle at 45% 45%,
+        color-mix(in srgb, var(--accent-1) 88%, transparent) 0%,
+        color-mix(in srgb, var(--accent-1) 42%, transparent) 28%,
+        color-mix(in srgb, var(--accent-1) 12%, transparent) 52%,
+        transparent 72%
+    );
     animation: auroraDrift1 19s ease-in-out infinite alternate;
 }
 
 .orb-2 {
-    width: min(64vw, 680px);
-    height: min(58vw, 600px);
-    bottom: -22%;
-    right: -14%;
-    opacity: 0.25;
-    background: radial-gradient(circle at 65% 65%, var(--accent-2) 0%, transparent 70%);
+    width: min(88vw, 920px);
+    height: min(78vw, 820px);
+    bottom: -30%;
+    right: -20%;
+    opacity: 0.32;
+    background: radial-gradient(
+        circle at 55% 55%,
+        color-mix(in srgb, var(--accent-2) 86%, transparent) 0%,
+        color-mix(in srgb, var(--accent-2) 40%, transparent) 28%,
+        color-mix(in srgb, var(--accent-2) 11%, transparent) 52%,
+        transparent 72%
+    );
     animation: auroraDrift2 23s ease-in-out infinite alternate;
 }
 
 .orb-3 {
-    width: min(54vw, 560px);
-    height: min(48vw, 500px);
-    top: 22%;
+    width: min(74vw, 760px);
+    height: min(66vw, 680px);
+    top: 14%;
     left: 48%;
-    opacity: 0.2;
-    background: radial-gradient(circle at 50% 50%, var(--accent-3) 0%, transparent 72%);
+    opacity: 0.25;
+    background: radial-gradient(
+        circle at 50% 50%,
+        color-mix(in srgb, var(--accent-3) 82%, transparent) 0%,
+        color-mix(in srgb, var(--accent-3) 34%, transparent) 30%,
+        color-mix(in srgb, var(--accent-3) 9%, transparent) 54%,
+        transparent 72%
+    );
     animation: auroraDrift3 29s ease-in-out infinite alternate;
 }
 
 .orb-4 {
-    width: min(46vw, 480px);
-    height: min(42vw, 440px);
-    bottom: 14%;
-    left: 10%;
-    opacity: 0.16;
-    background: radial-gradient(circle at 50% 50%, var(--accent-2) 0%, var(--accent-3) 42%, transparent 74%);
+    width: min(64vw, 660px);
+    height: min(58vw, 600px);
+    bottom: 6%;
+    left: 4%;
+    opacity: 0.22;
+    background: radial-gradient(
+        circle at 50% 50%,
+        color-mix(in srgb, var(--accent-2) 72%, transparent) 0%,
+        color-mix(in srgb, var(--accent-3) 32%, transparent) 32%,
+        color-mix(in srgb, var(--accent-3) 8%, transparent) 55%,
+        transparent 73%
+    );
     animation: auroraDrift4 31s ease-in-out infinite alternate;
 }
 
@@ -278,14 +299,13 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     mask-image: radial-gradient(ellipse 75% 65% at 50% 42%, #000 0%, transparent 82%);
 }
 
-/* Ultra-subtle film grain prevents gradient banding on dark displays */
+/* Ultra-subtle film grain prevents gradient banding without costly mix-blend-mode readback */
 .bg-grain {
     position: absolute;
     inset: 0;
-    opacity: 0.035;
-    mix-blend-mode: overlay;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-    background-size: 180px 180px;
+    opacity: 0.026;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 128 128' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-size: 128px 128px;
 }
 
 /* Soft cinematic vignette framing the stage */
@@ -293,6 +313,25 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     position: absolute;
     inset: 0;
     background: radial-gradient(ellipse 85% 80% at 50% 45%, transparent 45%, rgba(4, 5, 10, 0.65) 100%);
+}
+
+/* Automatic low-power GPU polish (keeps full visual look, skips expensive glass blurs) */
+body.perf-lite .category-tabs,
+body.perf-lite .controls-wrapper,
+body.perf-lite .swiper-button-prev,
+body.perf-lite .swiper-button-next,
+body.perf-lite .modal-backdrop {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+body.perf-lite .category-tabs,
+body.perf-lite .controls-wrapper {
+    background: rgba(18, 20, 29, 0.9);
+}
+
+body.perf-lite .bg-grain {
+    display: none;
 }
 
 /* Shell */
@@ -345,9 +384,8 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     font-size: 0.82rem;
     font-weight: 500;
     color: var(--text-secondary);
-    background: var(--bg-glass);
+    background: rgba(20, 22, 31, 0.82);
     border: 1px solid var(--border-subtle);
-    backdrop-filter: blur(12px);
     padding: 0.42rem 0.9rem;
     border-radius: var(--radius-pill);
     white-space: nowrap;
@@ -379,11 +417,9 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
-    will-change: transform, opacity, filter;
     transition:
-        opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
-        filter 0.24s ease;
+        opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .title-sep {
@@ -401,36 +437,30 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     display: flex;
     align-items: center;
     justify-content: center;
-    will-change: transform, opacity, filter;
     transition:
-        opacity 0.24s cubic-bezier(0.22, 1, 0.36, 1),
-        transform 0.34s cubic-bezier(0.22, 1, 0.36, 1),
-        filter 0.24s ease;
+        opacity 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .hero-exit-left {
     opacity: 0 !important;
-    transform: translate3d(-18px, -4px, 0);
-    filter: blur(5px);
+    transform: translate3d(-18px, -3px, 0);
 }
 
 .hero-exit-right {
     opacity: 0 !important;
-    transform: translate3d(18px, -4px, 0);
-    filter: blur(5px);
+    transform: translate3d(18px, -3px, 0);
 }
 
 .hero-enter-from-right {
     opacity: 0 !important;
-    transform: translate3d(20px, 6px, 0);
-    filter: blur(5px);
+    transform: translate3d(20px, 5px, 0);
     transition: none !important;
 }
 
 .hero-enter-from-left {
     opacity: 0 !important;
-    transform: translate3d(-20px, 6px, 0);
-    filter: blur(5px);
+    transform: translate3d(-20px, 5px, 0);
     transition: none !important;
 }
 
@@ -1030,7 +1060,7 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     text-underline-offset: 3px;
 }
 
-/* Main stage & Category Transition Choreography */
+/* Main stage & Category Transition Choreography (pure compositor transform + opacity) */
 .main-stage {
     flex: 1;
     display: flex;
@@ -1038,50 +1068,42 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     justify-content: flex-start;
     width: 100%;
     padding: 0.5rem 0 2rem;
-    will-change: transform, opacity, filter;
     transition:
-        opacity 0.2s cubic-bezier(0.4, 0, 0.2, 1),
-        transform 0.22s cubic-bezier(0.4, 0, 0.2, 1),
-        filter 0.2s ease;
+        opacity 0.18s cubic-bezier(0.4, 0, 0.2, 1),
+        transform 0.2s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .main-stage.stage-exit-left {
     opacity: 0;
-    transform: translate3d(-28px, 0, 0) scale(0.975);
-    filter: blur(4px);
+    transform: translate3d(-24px, 0, 0) scale(0.98);
     pointer-events: none;
 }
 
 .main-stage.stage-exit-right {
     opacity: 0;
-    transform: translate3d(28px, 0, 0) scale(0.975);
-    filter: blur(4px);
+    transform: translate3d(24px, 0, 0) scale(0.98);
     pointer-events: none;
 }
 
 @keyframes carouselEnterFromRight {
     from {
         opacity: 0;
-        transform: translate3d(38px, 8px, 0) scale(0.96);
-        filter: blur(4px);
+        transform: translate3d(32px, 6px, 0) scale(0.97);
     }
     to {
         opacity: 1;
         transform: translate3d(0, 0, 0) scale(1);
-        filter: blur(0);
     }
 }
 
 @keyframes carouselEnterFromLeft {
     from {
         opacity: 0;
-        transform: translate3d(-38px, 8px, 0) scale(0.96);
-        filter: blur(4px);
+        transform: translate3d(-32px, 6px, 0) scale(0.97);
     }
     to {
         opacity: 1;
         transform: translate3d(0, 0, 0) scale(1);
-        filter: blur(0);
     }
 }
 
@@ -1229,6 +1251,9 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     cursor: pointer;
     display: flex;
     flex-direction: column;
+    contain: layout style paint;
+    content-visibility: auto;
+    contain-intrinsic-size: 240px 410px;
     transition: transform var(--transition), border-color var(--transition), box-shadow var(--transition);
 }
 
@@ -1290,9 +1315,8 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     letter-spacing: 0.02em;
     padding: 0.24rem 0.58rem;
     border-radius: var(--radius-pill);
-    background: rgba(11, 12, 16, 0.78);
+    background: rgba(11, 12, 16, 0.84);
     color: #fff;
-    backdrop-filter: blur(8px);
     border: 1px solid rgba(255, 255, 255, 0.14);
     white-space: nowrap;
 }
@@ -1318,10 +1342,9 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     font-weight: 600;
     padding: 0.22rem 0.55rem;
     border-radius: var(--radius-pill);
-    background: rgba(11, 12, 16, 0.74);
+    background: rgba(11, 12, 16, 0.84);
     color: #e2e8f0;
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.14);
     white-space: nowrap;
     flex-shrink: 0;
 }
@@ -1895,9 +1918,8 @@ body[data-category="bioinfopaths"] .aurora-4 { transform: translate3d(14vw, 4vh,
     font-weight: 700;
     padding: 0.2rem 0.55rem;
     border-radius: var(--radius-pill);
-    background: rgba(11, 12, 16, 0.76);
+    background: rgba(11, 12, 16, 0.84);
     color: #fff;
-    backdrop-filter: blur(6px);
 }
 
 .post-images img {

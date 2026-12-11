@@ -24,7 +24,8 @@
         "4.png",
         "5.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-11-25-paletas-de-colores-en-r.webp"
     },
     {
       "id": "bioinforma2-2026-11-18-metabolomica-espacial-ii",
@@ -51,7 +52,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-11-18-metabolomica-espacial-ii.webp"
     },
     {
       "id": "bioinforma2-2026-11-04-genomas-de-organulos",
@@ -74,7 +76,8 @@
         "3.png",
         "4.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-11-04-genomas-de-organulos.webp"
     },
     {
       "id": "bioinforma2-2026-10-21-alphafold",
@@ -106,7 +109,8 @@
         "11.png",
         "12.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-10-21-alphafold.webp"
     },
     {
       "id": "bioinforma2-2026-10-14-vs-code-extensions",
@@ -131,7 +135,8 @@
         "4.png",
         "5.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-10-14-vs-code-extensions.webp"
     },
     {
       "id": "bioinforma2-2026-10-07-nombrar-genes",
@@ -157,7 +162,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-10-07-nombrar-genes.webp"
     },
     {
       "id": "bioinforma2-2026-09-16-machine-learning-en-bioinformatica",
@@ -182,7 +188,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-09-16-machine-learning-en-bioinformatica.webp"
     },
     {
       "id": "bioinforma2-2026-09-09-benchmark-bioinformatico",
@@ -209,7 +216,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-09-09-benchmark-bioinformatico.webp"
     },
     {
       "id": "bioinforma2-2026-07-29-metabolomica-espacial",
@@ -236,7 +244,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-07-29-metabolomica-espacial.webp"
     },
     {
       "id": "bioinforma2-2026-07-22-reproducibilidad-modularidad-automatizacion",
@@ -266,7 +275,8 @@
         "9.png",
         "10.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-07-22-reproducibilidad-modularidad-automatizacion.webp"
     },
     {
       "id": "bioinforma2-2026-07-08-traduccion-inversa",
@@ -294,7 +304,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-07-08-traduccion-inversa.webp"
     },
     {
       "id": "bioinforma2-2026-07-01-filogenia",
@@ -319,7 +330,8 @@
         "4.png",
         "5.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-07-01-filogenia.webp"
     },
     {
       "id": "bioinforma2-2026-06-10-reduccion-de-la-dimensionalidad",
@@ -346,7 +358,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-06-10-reduccion-de-la-dimensionalidad.webp"
     },
     {
       "id": "bioinforma2-2026-06-03-algoritmos-en-genomica",
@@ -373,7 +386,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-06-03-algoritmos-en-genomica.webp"
     },
     {
       "id": "bioinforma2-2026-05-20-de-bash-a-nextflow",
@@ -399,7 +413,8 @@
         "5.jpg",
         "6.jpg"
       ],
-      "cover": "1.jpg"
+      "cover": "1.jpg",
+      "thumb": "thumbnails/bioinforma2-2026-05-20-de-bash-a-nextflow.webp"
     },
     {
       "id": "bioinforma2-2026-05-06-transcriptomica-espacial",
@@ -427,7 +442,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-05-06-transcriptomica-espacial.webp"
     },
     {
       "id": "bioinforma2-2026-04-15-analisis-de-arrays-de-metilacion-ii",
@@ -456,7 +472,8 @@
         "8.png",
         "9.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-04-15-analisis-de-arrays-de-metilacion-ii.webp"
     },
     {
       "id": "bioinforma2-2026-03-11-dia-de-la-bioinformatica",
@@ -483,7 +500,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-03-11-dia-de-la-bioinformatica.webp"
     },
     {
       "id": "bioinforma2-2026-03-04-ai-para-generar-antibioticos",
@@ -510,7 +528,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-03-04-ai-para-generar-antibioticos.webp"
     },
     {
       "id": "bioinforma2-2026-02-25-citometria-espectral",
@@ -537,7 +556,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-02-25-citometria-espectral.webp"
     },
     {
       "id": "bioinforma2-2026-02-18-anotacion-single-cell",
@@ -563,7 +583,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-02-18-anotacion-single-cell.webp"
     },
     {
       "id": "bioinforma2-2026-02-11-archivos-fasta",
@@ -588,7 +609,8 @@
         "4.png",
         "5.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-02-11-archivos-fasta.webp"
     },
     {
       "id": "bioinforma2-2026-02-04-analisis-de-repertorios-ii",
@@ -614,7 +636,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-02-04-analisis-de-repertorios-ii.webp"
     },
     {
       "id": "bioinforma2-2026-01-21-analisis-de-arrays-de-metilacion",
@@ -644,7 +667,8 @@
         "9.png",
         "10.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2026-01-21-analisis-de-arrays-de-metilacion.webp"
     },
     {
       "id": "bioinforma2-2025-12-23-como-aprender-bioinformatica",
@@ -673,7 +697,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-12-23-como-aprender-bioinformatica.webp"
     },
     {
       "id": "bioinforma2-2025-12-17-tipos-de-normalizacion",
@@ -699,7 +724,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-12-17-tipos-de-normalizacion.webp"
     },
     {
       "id": "bioinforma2-2025-12-10-ai-para-generar-anticuerpos",
@@ -726,7 +752,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-12-10-ai-para-generar-anticuerpos.webp"
     },
     {
       "id": "bioinforma2-2025-12-03-analisis-de-repertorios",
@@ -752,7 +779,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-12-03-analisis-de-repertorios.webp"
     },
     {
       "id": "bioinforma2-2025-11-19-docker-ii",
@@ -777,7 +805,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-11-19-docker-ii.webp"
     },
     {
       "id": "bioinforma2-2025-11-05-shiny-datos-que-cobran-vida",
@@ -804,7 +833,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-11-05-shiny-datos-que-cobran-vida.webp"
     },
     {
       "id": "bioinforma2-2025-10-15-secuenciacion-ngs",
@@ -831,7 +861,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-10-15-secuenciacion-ngs.webp"
     },
     {
       "id": "bioinforma2-2025-10-08-bash-vs-gui",
@@ -857,7 +888,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-10-08-bash-vs-gui.webp"
     },
     {
       "id": "bioinforma2-2025-09-30-bioinformatica-vs-biologia-computacional",
@@ -885,7 +917,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-09-30-bioinformatica-vs-biologia-computacional.webp"
     },
     {
       "id": "bioinforma2-2025-06-25-scaffoldbasico",
@@ -912,7 +945,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-06-25-scaffoldbasico.webp"
     },
     {
       "id": "bioinforma2-2025-06-04-visual-studio-code",
@@ -941,7 +975,8 @@
         "8.png",
         "9.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-06-04-visual-studio-code.webp"
     },
     {
       "id": "bioinforma2-2025-05-28-renv",
@@ -968,7 +1003,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-05-28-renv.webp"
     },
     {
       "id": "bioinforma2-2025-05-21-comandos-awk-grep-y-sed-primeros-pasos-en-linux",
@@ -998,7 +1034,8 @@
         "9.png",
         "10.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-05-21-comandos-awk-grep-y-sed-primeros-pasos-en-linux.webp"
     },
     {
       "id": "bioinforma2-2025-05-14-data-visualization",
@@ -1028,7 +1065,8 @@
         "9.png",
         "10.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-05-14-data-visualization.webp"
     },
     {
       "id": "bioinforma2-2025-05-12-crea-tu-cuaderno-digital",
@@ -1055,7 +1093,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-05-12-crea-tu-cuaderno-digital.webp"
     },
     {
       "id": "bioinforma2-2025-05-07-contenedores-docker-y-singularity",
@@ -1081,7 +1120,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-05-07-contenedores-docker-y-singularity.webp"
     },
     {
       "id": "bioinforma2-2025-04-30-shortcuts-para-r-y-python",
@@ -1107,7 +1147,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-04-30-shortcuts-para-r-y-python.webp"
     },
     {
       "id": "bioinforma2-2025-04-23-la-evolucion-de-la-transcriptomica",
@@ -1133,7 +1174,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-04-23-la-evolucion-de-la-transcriptomica.webp"
     },
     {
       "id": "bioinforma2-2025-04-02-github",
@@ -1163,7 +1205,8 @@
         "9.png",
         "10.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-04-02-github.webp"
     },
     {
       "id": "bioinforma2-2025-03-26-montar-un-servidor-ssh",
@@ -1192,7 +1235,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-03-26-montar-un-servidor-ssh.webp"
     },
     {
       "id": "bioinforma2-2025-03-19-principal-component-analysis",
@@ -1219,7 +1263,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-03-19-principal-component-analysis.webp"
     },
     {
       "id": "bioinforma2-2025-03-05-clusters-de-computo",
@@ -1241,7 +1286,8 @@
         "3.png",
         "4.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-03-05-clusters-de-computo.webp"
     },
     {
       "id": "bioinforma2-2025-02-26-coordenadas-0-based-vs-1-based",
@@ -1263,7 +1309,8 @@
         "3.png",
         "4.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2025-02-26-coordenadas-0-based-vs-1-based.webp"
     },
     {
       "id": "bioinforma2-2024-04-01-genecodis",
@@ -1295,7 +1342,8 @@
         "11.png",
         "12.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2024-04-01-genecodis.webp"
     },
     {
       "id": "bioinforma2-2023-12-20-que-es-un-gwas",
@@ -1323,7 +1371,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-12-20-que-es-un-gwas.webp"
     },
     {
       "id": "bioinforma2-2023-11-24-reduccion-de-dimensiones",
@@ -1351,7 +1400,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-11-24-reduccion-de-dimensiones.webp"
     },
     {
       "id": "bioinforma2-2023-11-15-ontologia-de-fenotipos",
@@ -1373,7 +1423,8 @@
         "3.png",
         "4.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-11-15-ontologia-de-fenotipos.webp"
     },
     {
       "id": "bioinforma2-2023-06-27-spatial-transcriptomics",
@@ -1400,7 +1451,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-06-27-spatial-transcriptomics.webp"
     },
     {
       "id": "bioinforma2-2023-06-14-anotadores-de-variantes-vep-y-annovar",
@@ -1425,7 +1477,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-06-14-anotadores-de-variantes-vep-y-annovar.webp"
     },
     {
       "id": "bioinforma2-2023-05-16-transcriptomica",
@@ -1450,7 +1503,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-05-16-transcriptomica.webp"
     },
     {
       "id": "bioinforma2-2023-05-10-crear-figuras-con-inkscape",
@@ -1474,7 +1528,8 @@
         "3.png",
         "4.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-05-10-crear-figuras-con-inkscape.webp"
     },
     {
       "id": "bioinforma2-2023-04-26-metagenomica",
@@ -1507,7 +1562,8 @@
         "11.png",
         "12.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-04-26-metagenomica.webp"
     },
     {
       "id": "bioinforma2-2023-03-29-shiny-apps",
@@ -1533,7 +1589,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-03-29-shiny-apps.webp"
     },
     {
       "id": "bioinforma2-2023-02-08-nosotras-en-la-bioinformatica",
@@ -1560,7 +1617,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-02-08-nosotras-en-la-bioinformatica.webp"
     },
     {
       "id": "bioinforma2-2023-01-18-que-es-chatgpt",
@@ -1586,7 +1644,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2023-01-18-que-es-chatgpt.webp"
     },
     {
       "id": "bioinforma2-2022-12-28-google-collab",
@@ -1610,7 +1669,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2022-12-28-google-collab.webp"
     },
     {
       "id": "bioinforma2-2022-12-07-cheat-sheet",
@@ -1637,7 +1697,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2022-12-07-cheat-sheet.webp"
     },
     {
       "id": "bioinforma2-2022-12-02-quarto",
@@ -1668,7 +1729,8 @@
         "10.png",
         "11.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2022-12-02-quarto.webp"
     },
     {
       "id": "bioinforma2-2022-11-30-como-leer-ficheros-masivos-rapidamente-en-r",
@@ -1695,7 +1757,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2022-11-30-como-leer-ficheros-masivos-rapidamente-en-r.webp"
     },
     {
       "id": "bioinforma2-2022-11-23-git-y-github",
@@ -1721,7 +1784,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2022-11-23-git-y-github.webp"
     },
     {
       "id": "bioinforma2-2022-10-26-familiarizarse-con-la-bioinformatica",
@@ -1748,7 +1812,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinforma2-2022-10-26-familiarizarse-con-la-bioinformatica.webp"
     }
   ],
   "bioinfocomms": [
@@ -1777,7 +1842,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-2026-05-27-katherin-otalora-amps-en-reptiles.webp"
     },
     {
       "id": "bioinfocomms-2026-04-29-everardo-gutierrez-millan-triatoma-pallidipennis-y-chagas",
@@ -1805,7 +1871,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-2026-04-29-everardo-gutierrez-millan-triatoma-pallidipennis-y-chagas.webp"
     },
     {
       "id": "bioinfocomms-2026-04-08-carolina-gomez-albarran-micotoxinas-y-kefir",
@@ -1832,7 +1899,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-2026-04-08-carolina-gomez-albarran-micotoxinas-y-kefir.webp"
     },
     {
       "id": "bioinfocomms-2026-03-26-pablo-castillo-garcia-digestion-anaerobia",
@@ -1858,7 +1926,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-2026-03-26-pablo-castillo-garcia-digestion-anaerobia.webp"
     },
     {
       "id": "bioinfocomms-2026-01-28-jorge-martin-arana-ctdna-en-cancer-de-colon",
@@ -1884,7 +1953,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-2026-01-28-jorge-martin-arana-ctdna-en-cancer-de-colon.webp"
     },
     {
       "id": "bioinfocomms-bioinfocomms-4-carolina-monzo-mosim",
@@ -1910,7 +1980,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-bioinfocomms-4-carolina-monzo-mosim.webp"
     },
     {
       "id": "bioinfocomms-bioinfocomms-3-carolina-monzo-long-reads",
@@ -1939,7 +2010,8 @@
         "8.png",
         "9.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-bioinfocomms-3-carolina-monzo-long-reads.webp"
     },
     {
       "id": "bioinfocomms-bioinfocomms-2-claudio-diaz-garcia",
@@ -1967,7 +2039,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-bioinfocomms-2-claudio-diaz-garcia.webp"
     },
     {
       "id": "bioinfocomms-bioinfocomms-1-lluis-bertrans",
@@ -1996,7 +2069,8 @@
         "7.png",
         "8.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfocomms-bioinfocomms-1-lluis-bertrans.webp"
     }
   ],
   "bioinfopaths": [
@@ -2030,7 +2104,8 @@
         "11.png",
         "12.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfopaths-2026-12-02-la-ia-y-los-llms-en-bioinformatica.webp"
     },
     {
       "id": "bioinfopaths-2026-10-28-recursos-de-aprendizaje-rosalind",
@@ -2057,7 +2132,8 @@
         "6.png",
         "7.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfopaths-2026-10-28-recursos-de-aprendizaje-rosalind.webp"
     },
     {
       "id": "bioinfopaths-2026-05-13-becas-de-doctorado",
@@ -2086,7 +2162,8 @@
         "9.png",
         "10.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfopaths-2026-05-13-becas-de-doctorado.webp"
     },
     {
       "id": "bioinfopaths-2026-04-22-como-elegir-un-buen-laboratorio",
@@ -2111,7 +2188,8 @@
         "5.png",
         "6.png"
       ],
-      "cover": "1.png"
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfopaths-2026-04-22-como-elegir-un-buen-laboratorio.webp"
     }
   ]
 }

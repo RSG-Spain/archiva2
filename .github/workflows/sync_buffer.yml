@@ -34,6 +34,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install Pillow for WebP cover thumbnails
+        run: python -m pip install --quiet pillow
+
       - name: Run Buffer sync script
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
@@ -64,7 +67,7 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
           git checkout -b "$BRANCH"
-          git add Bioinforma2 BioinfoComms BioinfoPaths metadata.json posts.json .buffer_sync_state.json
+          git add Bioinforma2 BioinfoComms BioinfoPaths thumbnails metadata.json posts.json .buffer_sync_state.json
           git commit -m "Sync new posts from Buffer ($(date -u +%Y-%m-%d))"
           git push -u origin "$BRANCH"
 

@@ -3,6 +3,11 @@ import os
 import re
 import unicodedata
 
+try:
+    from PIL import Image
+except ImportError:
+    Image = None
+
 
 CATEGORIES = [
     ("bioinforma2", "Bioinforma2"),
@@ -12,6 +17,9 @@ CATEGORIES = [
 
 IMAGE_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp")
 METADATA_FILE = "metadata.json"
+THUMB_DIR = "thumbnails"
+THUMB_MAX_WIDTH = 520
+THUMB_QUALITY = 82
 
 # Fallback keyword-to-tag rules for future posts not yet listed in metadata.json
 FALLBACK_TAG_RULES = [
@@ -125,6 +133,32 @@ def post_sort_key(post: dict):
     return (0, "", num, post["title"].lower())
 
 
+def generate_cover_thumbnail(post_id: str, cover_path: str) -> str:
+    """Create or reuse a lightweight WebP cover thumbnail for fast card loading."""
+    if Image is None:
+        return ""
+
+    os.makedirs(THUMB_DIR, exist_ok=True)
+    thumb_rel = f"{THUMB_DIR}/{post_id}.webp"
+
+    if os.path.exists(thumb_rel):
+        if os.path.getmtime(thumb_rel) >= os.path.getmtime(cover_path):
+            return thumb_rel
+
+    try:
+        with Image.open(cover_path) as im:
+            im = im.convert("RGB")
+            if im.width > THUMB_MAX_WIDTH:
+                ratio = THUMB_MAX_WIDTH / float(im.width)
+                new_h = max(1, int(round(im.height * ratio)))
+                im = im.resize((THUMB_MAX_WIDTH, new_h), Image.Resampling.LANCZOS)
+            im.save(thumb_rel, format="WEBP", quality=THUMB_QUALITY, method=6)
+        return thumb_rel
+    except Exception as exc:
+        print(f"Warning: could not create thumbnail for {cover_path}: {exc}")
+        return ""
+
+
 def get_posts_from_dir(category_key: str, base_dir: str, metadata: dict):
     """Scan a category directory and build structured post entries."""
     posts = []
@@ -173,6 +207,9 @@ def get_posts_from_dir(category_key: str, base_dir: str, metadata: dict):
         authors = meta.get("authors", [])
         paper_author = extract_paper_author(category_key, title)
 
+        cover_file = files[0]
+        thumb_path = generate_cover_thumbnail(post_id, os.path.join(full_path, cover_file))
+
         posts.append(
             {
                 "id": post_id,
@@ -186,7 +223,8 @@ def get_posts_from_dir(category_key: str, base_dir: str, metadata: dict):
                 "year": year,
                 "slideCount": len(files),
                 "images": files,
-                "cover": files[0],
+                "cover": cover_file,
+                "thumb": thumb_path,
             }
         )
 
