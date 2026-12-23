@@ -350,6 +350,11 @@ def main():
             continue
 
         caption = post.get("text") or ""
+        if "#archiva2" in caption.lower():
+            print(f"  [skip] {post_date} ({post_id}): tagged with #Archiva2 (meta/promo post).")
+            processed_ids.add(post_id)
+            continue
+
         hinted_cat = detect_category_from_text(caption)
         if not hinted_cat and not gemini_key:
             print(f"  [skip] {post_date} ({post_id}): no series hashtag and no GEMINI_API_KEY.")
