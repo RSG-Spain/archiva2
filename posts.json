@@ -2075,6 +2075,34 @@
   ],
   "bioinfopaths": [
     {
+      "id": "bioinfopaths-2026-12-22-resultados-o-salud-mental",
+      "category": "bioinfopaths",
+      "folder": "BioinfoPaths/2026-12-22 Resultados o salud mental",
+      "title": "Resultados o salud mental",
+      "authors": [
+        "Laia Diez-Ahijado"
+      ],
+      "paperAuthor": "",
+      "tags": [
+        "Carrera & Recursos",
+        "Comunidad"
+      ],
+      "date": "2026-12-22",
+      "year": 2026,
+      "slideCount": 7,
+      "images": [
+        "1.png",
+        "2.png",
+        "3.png",
+        "4.png",
+        "5.png",
+        "6.png",
+        "7.png"
+      ],
+      "cover": "1.png",
+      "thumb": "thumbnails/bioinfopaths-2026-12-22-resultados-o-salud-mental.webp"
+    },
+    {
       "id": "bioinfopaths-2026-12-02-la-ia-y-los-llms-en-bioinformatica",
       "category": "bioinfopaths",
       "folder": "BioinfoPaths/2026-12-02 La IA y los LLMs en bioinformática",

@@ -299,6 +299,10 @@
     "tags": ["Microbioma", "Genómica"],
     "authors": ["Fabián Robledo", "Daniel González Camblor"]
   },
+  "bioinfopaths-2026-12-22-resultados-o-salud-mental": {
+    "tags": ["Carrera & Recursos", "Comunidad"],
+    "authors": ["Laia Diez-Ahijado"]
+  },
   "bioinfopaths-2026-12-02-la-ia-y-los-llms-en-bioinformatica": {
     "tags": ["IA & ML", "Carrera & Recursos"],
     "authors": ["Daniel González Camblor"]
